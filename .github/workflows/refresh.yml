@@ -104,4 +104,4 @@ jobs:
 
       - name: Warm Cloudflare backup mirror
         if: success()
-        run: curl -fsS "https://handset-catalog.handset-store.workers.dev/__sync" || true
+        run: curl -fsS -A "handset-data-bot" "https://handset-catalog.handset-store.workers.dev/__sync" || true
