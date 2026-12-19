@@ -57,7 +57,7 @@ jobs:
                       "body": (rel.get("body") or "").strip(),
                       "asset_name": apk.get("name", ""),
                       "download_url": apk.get("browser_download_url", ""),
-                      "fallback_download_url": "https://handset-catalog.pages.dev/handset-store-latest.apk",
+                      "fallback_download_url": "https://handset-catalog.handset-store.workers.dev/handset-store-latest.apk",
                       "size": int(apk.get("size") or 0),
                   }
                   with open("dist/release.json", "w") as f:
@@ -101,3 +101,7 @@ jobs:
               except Exception as exc:
                   print("Purge warning:", exc)
           PY
+
+      - name: Warm Cloudflare backup mirror
+        if: success()
+        run: curl -fsS "https://handset-catalog.handset-store.workers.dev/__sync" || true
