@@ -88,7 +88,7 @@ jobs:
           time.sleep(5)
           repo = os.environ["REPO_SLUG"]
           primary = [f"/gh/{repo}@data/apps.json", f"/gh/{repo}@data/index.json", f"/gh/{repo}@data/feedback.json", f"/gh/{repo}@data/release.json"]
-          paths = [f"/gh/{repo}@data/versions/{i:02x}.bin" for i in range(256)] + [f"/gh/{repo}@data/catalog/{i:02x}.bin" for i in range(256)]
+          paths = [f"/gh/{repo}@data/versions/{i:02x}.json" for i in range(256)] + [f"/gh/{repo}@data/catalog/{i:02x}.hs1" for i in range(256)]
           for batch in [primary] + [paths[s:s + 50] for s in range(0, len(paths), 50)]:
               req = urllib.request.Request(
                   "https://purge.jsdelivr.net/",
