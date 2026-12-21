@@ -1,19 +1,16 @@
 #!/usr/bin/env python3
-"""Build an owned Handset catalog data plane from upstream release sources.
+"""Build an owned Handset catalog feed from upstream release sources.
 
-Reads `catalog-pipeline/sources.json` (see bootstrap_sources.py), asks each upstream
-host for its latest release, and writes a complete Schema-3 data plane:
+Reads `catalog-pipeline/sources.json`, resolves the latest APK release from each upstream
+host, and writes Handset HS1 catalog partitions:
 
-    apps.json                 fast-path catalog (one flat JSON list)
+    apps.json                 flat JSON catalog
     index.json                shard metadata
-    catalog/<pp>.bin          schema-3 catalog shards
-    versions/<pp>.bin         id -> latest version shards
-    releases/<aa>/<bb>.json   per-repo release buckets (fallback resolution)
+    catalog/<pp>.hs1          gzip-compressed HS1 catalog partitions
+    versions/<pp>.json        id -> latest version partitions
+    releases/<aa>/<bb>.json   per-repo release buckets
     detail/<aa>/<bb>.json     descriptions / screenshots / sites
-    catalog-manifest.json     generation metadata (patches, counts, failures)
-
-The output matches app/.../data/catalog/CatalogDataPlane.kt so the app reads
-directly from the published data branch.
+    catalog-manifest.json     generation metadata
 
 Usage:
     GITHUB_TOKEN=... python3 catalog-pipeline/build_catalog.py --out dist
@@ -24,6 +21,8 @@ from __future__ import annotations
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
+import gzip
+import hashlib
 import json
 import os
 import re
@@ -39,8 +38,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 PIPELINE = Path(__file__).resolve().parent
 
-MAGIC = b"ORD3"
-SCHEMA = 3
+MAGIC = b"HS1\n"
+SCHEMA = 1
+FORMAT = "HS1"
 COLUMNS = [
     "id", "name", "icon", "category", "author",
     "packageName", "repo", "version", "size", "platform",
@@ -67,201 +67,60 @@ REJECT_TOKENS = (".idsig", ".sha256", ".sig", ".asc", ".zip", "debug")
 
 
 # ---------------------------------------------------------------------------
-# Hashing / encoding
+# Hashing / HS1 encoding
 # ---------------------------------------------------------------------------
 
-def fnv1a64(text: str) -> int:
-    h = 0xCBF29CE484222325
-    for byte in text.encode("utf-8"):
-        h ^= byte
-        h = (h * 0x100000001B3) & 0xFFFFFFFFFFFFFFFF
-    return h
+def sha256_hex(text: str) -> str:
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
 
 def part_of(key: str, part_bytes: int = 1) -> str:
-    h = fnv1a64(key)
-    out = []
-    for _ in range(part_bytes):
-        out.append(f"{h & 0xFF:02x}")
-        h >>= 8
-    return "".join(out)
+    width = max(2, min(64, part_bytes * 2))
+    return sha256_hex(key)[:width]
 
 
 def shard_of(key: str) -> tuple[str, str]:
-    h = fnv1a64(key)
-    return f"{h & 0xFF:02x}", f"{(h >> 8) & 0xFF:02x}"
-
-
-def varint(value: int) -> bytes:
-    out = bytearray()
-    while True:
-        byte = value & 0x7F
-        value >>= 7
-        if value:
-            out.append(byte | 0x80)
-        else:
-            out.append(byte)
-            return bytes(out)
-
-
-def enc_str(text: str) -> bytes:
-    raw = text.encode("utf-8")
-    return varint(len(raw)) + raw
-
-
-def build_table(values: list[str]) -> tuple[bytes, dict[str, int]]:
-    index: dict[str, int] = {}
-    unique: list[str] = []
-    for value in values:
-        if value not in index:
-            index[value] = len(unique)
-            unique.append(value)
-    out = bytearray(varint(len(unique)))
-    for value in unique:
-        out += enc_str(value)
-    return bytes(out), index
-
-
-def split_icon(url: str) -> tuple[str, str]:
-    if "://" not in url:
-        return "", url
-    scheme, rest = url.split("://", 1)
-    if "/" in rest:
-        host, tail = rest.split("/", 1)
-        return f"{scheme}://{host}", "/" + tail
-    return f"{scheme}://{rest}", ""
+    digest = sha256_hex(key)
+    return digest[:2], digest[2:4]
 
 
 def encode_catalog(apps: list[dict]) -> bytes:
-    hosts: list[str] = []
-    host_index: dict[str, int] = {}
-    tails: list[str] = []
-    host_per_row: list[int] = []
-    for app in apps:
-        host, tail = split_icon(app["icon"])
-        if host not in host_index:
-            host_index[host] = len(hosts)
-            hosts.append(host)
-        host_per_row.append(host_index[host])
-        tails.append(tail)
-
-    columns = {
-        0: [a["id"] for a in apps],
-        1: [a["name"] for a in apps],
-        2: tails,
-        3: [a["category"] for a in apps],
-        4: [a["author"] for a in apps],
-        5: [a["package"] for a in apps],
-        6: [a["repo"] for a in apps],
-        7: [a["version"] for a in apps],
-        8: [a["size"] for a in apps],
-        9: [a["platform"] for a in apps],
-        10: [a["downloadUrl"] for a in apps],
-        11: [a["releaseKeyword"] for a in apps],
-    }
-    tables: list[bytes] = []
-    indexes: list[dict[str, int]] = []
-    for i in range(len(COLUMNS)):
-        table, index = build_table(columns[i])
-        tables.append(table)
-        indexes.append(index)
-
-    out = bytearray(MAGIC)
-    out.append(SCHEMA)
-    out += varint(len(apps))
-    for table in tables:
-        out += table
-    out += build_table(hosts)[0]
-
-    for row, app in enumerate(apps):
-        out += varint(indexes[0][app["id"]])
-        out += varint(indexes[1][app["name"]])
-        out += varint(host_per_row[row])
-        out += enc_str(tails[row])
-        out += varint(indexes[3][app["category"]])
-        out += varint(indexes[4][app["author"]])
-        out += varint(indexes[5][app["package"]])
-        out += varint(indexes[6][app["repo"]])
-        out += varint(indexes[7][app["version"]])
-        out += varint(indexes[8][app["size"]])
-        out += varint(PLATFORMS.index(app["platform"]))
-        out += varint(indexes[10][app["downloadUrl"]])
-        out += varint(indexes[11][app["releaseKeyword"]])
-    return bytes(out)
+    records = [
+        {
+            "id": app["id"],
+            "name": app["name"],
+            "icon": app["icon"],
+            "category": app["category"],
+            "author": app["author"],
+            "packageName": app["package"],
+            "repo": app["repo"],
+            "version": app["version"],
+            "size": app["size"],
+            "platform": app["platform"],
+            "downloadUrl": app["downloadUrl"],
+            "releaseKeyword": app["releaseKeyword"],
+        }
+        for app in apps
+    ]
+    payload = json.dumps(records, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
+    return MAGIC + gzip.compress(payload, compresslevel=9)
 
 
 def encode_versions(pairs: list[tuple[str, str]]) -> bytes:
-    ids = [p[0] for p in pairs]
-    versions = [p[1] for p in pairs]
-    ids_table, id_index = build_table(ids)
-    ver_table, ver_index = build_table(versions)
-    out = bytearray(MAGIC)
-    out.append(SCHEMA)
-    out += varint(len(pairs))
-    out += ids_table
-    out += ver_table
-    for app_id, version in pairs:
-        out += varint(id_index[app_id])
-        out += varint(ver_index[version])
-    return bytes(out)
+    mapping = {app_id: version for app_id, version in pairs}
+    return json.dumps(mapping, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
 
 
 # ---------------------------------------------------------------------------
-# Decoder used by --self-test (mirrors CatalogDataPlane.kt)
+# Decoder used by --self-test (matches CatalogDataPlane.kt)
 # ---------------------------------------------------------------------------
-
-class _Reader:
-    def __init__(self, blob: bytes):
-        self.blob = blob
-        self.pos = 4
-
-    def u8(self) -> int:
-        value = self.blob[self.pos]
-        self.pos += 1
-        return value
-
-    def varint(self) -> int:
-        shift = 0
-        result = 0
-        while True:
-            byte = self.u8()
-            result |= (byte & 0x7F) << shift
-            if not byte & 0x80:
-                return result
-            shift += 7
-
-    def string(self) -> str:
-        size = self.varint()
-        text = self.blob[self.pos:self.pos + size].decode("utf-8")
-        self.pos += size
-        return text
-
-    def table(self) -> list[str]:
-        return [self.string() for _ in range(self.varint())]
-
 
 def decode_catalog(blob: bytes) -> list[dict]:
-    assert blob[:4] == MAGIC, "bad magic"
-    reader = _Reader(blob)
-    assert reader.u8() == SCHEMA
-    count = reader.varint()
-    tables = [reader.table() for _ in COLUMNS]
-    hosts = reader.table()
-    out = []
-    for _ in range(count):
-        values = []
-        for i in range(len(COLUMNS)):
-            idx = reader.varint()
-            if i == 2:
-                tail = reader.string()
-                host = hosts[idx] if idx < len(hosts) else ""
-                values.append(host + tail)
-            elif i == 9:
-                values.append(PLATFORMS[idx] if idx < len(PLATFORMS) else "Unknown")
-            else:
-                values.append(tables[i][idx] if idx < len(tables[i]) else "")
-        out.append(dict(zip(COLUMNS, values)))
-    return out
+    if blob.startswith(MAGIC):
+        raw = gzip.decompress(blob[len(MAGIC):]).decode("utf-8")
+    else:
+        raw = blob.decode("utf-8")
+    return json.loads(raw)
 
 
 # ---------------------------------------------------------------------------
@@ -358,6 +217,11 @@ def pick_asset(assets: list[dict], keyword: str) -> dict | None:
         prefix_hits = [a for a in hits if (a.get("name") or "").lower().startswith(kw)]
         candidates = prefix_hits or hits
 
+    # F-Droid flavors can ship under a different package name, so use the regular build when both exist.
+    non_fdroid = [a for a in candidates if "fdroid" not in (a.get("name") or "").lower()]
+    if non_fdroid:
+        candidates = non_fdroid
+
     def score(asset: dict) -> int:
         name = (asset.get("name") or "").lower()
         base = 55
@@ -370,6 +234,8 @@ def pick_asset(assets: list[dict], keyword: str) -> dict | None:
                     break
         if "-legacy" in name or "_legacy" in name:
             base -= 25
+        if "-lite" in name or "_lite" in name:
+            base -= 15
         return base
 
     return max(candidates, key=score)
@@ -606,7 +472,10 @@ def _resolve_one(source: dict, resolver: Resolver) -> tuple[dict | None, dict | 
         else:
             return None, None, rel_info, f"{source['id']}: {exc}"
 
-    if not allow_pending and not download_url.lower().split("?")[0].endswith(".apk"):
+    # Never publish an entry that has nothing to download. allow_pending entries come back on their own once an upstream build appears.
+    if not download_url:
+        return None, None, rel_info, None
+    if not download_url.lower().split("?")[0].endswith(".apk"):
         return None, None, rel_info, f"{source['id']}: resolved non-apk url {download_url}"
 
     entry_repo = repo if kind in ("github", "gitlab", "codeberg") else ""
@@ -703,11 +572,11 @@ def write_plane(out: Path, apps: list[dict], extras: dict, sources: dict, failur
 
     (out / "catalog").mkdir(exist_ok=True)
     for part, group in catalog_groups.items():
-        (out / "catalog" / f"{part}.bin").write_bytes(encode_catalog(group))
+        (out / "catalog" / f"{part}.hs1").write_bytes(encode_catalog(group))
 
     (out / "versions").mkdir(exist_ok=True)
     for part, group in version_groups.items():
-        (out / "versions" / f"{part}.bin").write_bytes(encode_versions(group))
+        (out / "versions" / f"{part}.json").write_bytes(encode_versions(group))
 
     detail_groups: dict[tuple[str, str], dict] = {}
     for app in apps:
@@ -753,6 +622,7 @@ def write_plane(out: Path, apps: list[dict], extras: dict, sources: dict, failur
     generated_at = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
     index = {
         "schema": SCHEMA,
+        "format": FORMAT,
         "generated_at": generated_at,
         "apps": len(apps),
         "repos": len(extras["releases"]),
