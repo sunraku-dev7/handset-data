@@ -1,0 +1,29 @@
+{
+  "catalog": {
+    "name": "Handset Catalog",
+    "homepage": "https://github.com/sunraku-dev7/handset-store",
+    "data_branch": "data"
+  },
+  "generated_at": "2026-12-26T13:43:42+00:00",
+  "apps": 519,
+  "schema": 1,
+  "mirrors": [
+    "cdn.jsdelivr.net",
+    "raw.githubusercontent.com"
+  ],
+  "patches": {
+    "morphe-patches": {
+      "repo": "MorpheApp/morphe-patches",
+      "tag": "v2.8.0"
+    },
+    "morphe-manager": {
+      "repo": "MorpheApp/morphe-manager",
+      "tag": "v2.12.0"
+    },
+    "morphe-patcher": {
+      "repo": "MorpheApp/morphe-patcher",
+      "tag": "v2.9.1"
+    }
+  },
+  "failures": []
+}
