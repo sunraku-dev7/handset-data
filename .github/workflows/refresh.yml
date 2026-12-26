@@ -23,13 +23,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-python@v5
+      - uses: setup-python@v5
         with:
           python-version: "3.12"
 
       - name: Sync latest pipeline definitions from handset-store if available
         run: |
-          for fn in sources.json build_catalog.py feedback.json; do
+          for fn in sources.json build_catalog.py nullforge.py feedback.json controls.json prompts.json; do
             curl -fsSL "https://raw.githubusercontent.com/sunraku-dev7/handset-store/main/catalog-pipeline/$fn" -o "catalog-pipeline/$fn.new" && mv "catalog-pipeline/$fn.new" "catalog-pipeline/$fn" || rm -f "catalog-pipeline/$fn.new"
           done
 
@@ -37,9 +37,14 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           HANDSET_REPO: sunraku-dev7/handset-store
+          HANDSET_API_URL: https://handset-api.handset-store.workers.dev
         run: |
           python3 catalog-pipeline/build_catalog.py --out dist --min-apps 80
-          cp catalog-pipeline/feedback.json dist/feedback.json
+          for extra in feedback.json controls.json prompts.json; do
+            if [ -f "catalog-pipeline/$extra" ]; then
+              cp "catalog-pipeline/$extra" "dist/$extra"
+            fi
+          done
           python3 - << 'PY'
           import json, os, urllib.request
           token = os.environ.get("GITHUB_TOKEN", "")
@@ -87,7 +92,15 @@ jobs:
           import json, os, time, urllib.request
           time.sleep(5)
           repo = os.environ["REPO_SLUG"]
-          primary = [f"/gh/{repo}@data/apps.json", f"/gh/{repo}@data/index.json", f"/gh/{repo}@data/feedback.json", f"/gh/{repo}@data/release.json"]
+          primary = [
+              f"/gh/{repo}@data/apps.json",
+              f"/gh/{repo}@data/index.json",
+              f"/gh/{repo}@data/feedback.json",
+              f"/gh/{repo}@data/release.json",
+              f"/gh/{repo}@data/controls.json",
+              f"/gh/{repo}@data/prompts.json",
+              f"/gh/{repo}@data/votes.json",
+          ]
           paths = [f"/gh/{repo}@data/versions/{i:02x}.json" for i in range(256)] + [f"/gh/{repo}@data/catalog/{i:02x}.hs1" for i in range(256)]
           for batch in [primary] + [paths[s:s + 50] for s in range(0, len(paths), 50)]:
               req = urllib.request.Request(
