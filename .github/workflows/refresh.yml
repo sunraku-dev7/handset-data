@@ -30,7 +30,7 @@ jobs:
       - name: Sync latest pipeline definitions from handset-store if available
         run: |
           for fn in sources.json build_catalog.py nullforge.py feedback.json controls.json prompts.json; do
-            curl -fsSL "https://raw.githubusercontent.com/sunraku-dev7/handset-store/main/catalog-pipeline/$fn" -o "catalog-pipeline/$fn.new" && mv "catalog-pipeline/$fn.new" "catalog-pipeline/$fn" || rm -f "catalog-pipeline/$fn.new"
+            curl -fsSL --retry 4 --retry-delay 3 --retry-all-errors "https://raw.githubusercontent.com/sunraku-dev7/handset-store/main/catalog-pipeline/$fn" -o "catalog-pipeline/$fn.new" && mv "catalog-pipeline/$fn.new" "catalog-pipeline/$fn"
           done
 
       - name: Build data plane
