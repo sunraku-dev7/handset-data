@@ -75,6 +75,11 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          for doc in LICENSE NOTICE README.md; do
+            if [ -f "$doc" ]; then
+              cp "$doc" "dist/$doc"
+            fi
+          done
           cd dist
           git init -q
           git config user.name "handset-data-bot"

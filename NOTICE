@@ -1,0 +1,25 @@
+Handset Data
+Copyright (C) 2026 Handset Contributors
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version.
+
+See <https://www.gnu.org/licenses/gpl-3.0.txt>.
+
+---------------------------------------------------------------------------
+Third-party data and schema attribution
+---------------------------------------------------------------------------
+
+Catalog JSON schema and baseline data
+    The catalog JSON schema (githubRepo, gitlabRepo, gitlabDomain, codebergRepo,
+    releaseKeyword) and baseline app entries and descriptions are derived from
+    Orion-Data by RookieEnough, licensed under GPL-3.0.
+    https://github.com/RookieEnough/Orion-Data
+    https://github.com/RookieEnough/Orion-Store
+
+Upstream releases and community builds
+    Catalog entries index public metadata and release links from upstream
+    repositories, F-Droid, NullForge, Reseam, and MicroG-RE without modifying
+    or rehosting third-party binaries.
