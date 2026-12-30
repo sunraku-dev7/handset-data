@@ -35,6 +35,8 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
+import nullforge
+
 ROOT = Path(__file__).resolve().parent.parent
 PIPELINE = Path(__file__).resolve().parent
 
@@ -48,13 +50,6 @@ COLUMNS = [
 ]
 PLATFORMS = ["Android", "Windows", "Linux", "iOS", "Web"]
 REPO = os.environ.get("HANDSET_REPO", "sunraku-dev7/handset-store")
-MORPHE_PRIMARY_REPO = "X-Abhishek-X/Morphe-Automated-Build-Scripts"
-SECONDARY_MORPHE_MIRRORS = [
-    "krvstek/uni-apks",
-    "nullcpy/rvb",
-    "byehi98/revanced-builder",
-    "monsivamon/morpheapp-apk",
-]
 USER_AGENT = f"handset-catalog/1.0 (+https://github.com/{REPO})"
 ABI_SCORE = [
     ("universal", 50),
@@ -187,15 +182,34 @@ def _keyword_matches(asset_name: str, keyword: str) -> bool:
     kw = keyword.lower().strip()
     if kw in ("", "apk", ".apk"):
         return True
+    if "lite" not in kw and re.search(r"(?:^|[-_.])lite(?:[-_.]|$)", low):
+        return False
     if low.startswith(kw):
         return True
     stem = kw.rstrip("-_")
     norm_kw = re.sub(r"[^a-z0-9]", "", stem)
     if len(norm_kw) >= 4:
-        return kw in low or norm_kw in re.sub(r"[^a-z0-9]", "", low)
+        norm_low = re.sub(r"[^a-z0-9]", "", low)
+        if "lite" not in norm_kw and f"{norm_kw}lite" in norm_low:
+            return False
+        return kw in low or norm_kw in norm_low
     if stem:
         return bool(re.search(rf"(?:^|[-_.]){re.escape(stem)}(?:[-_.]|$)", low))
     return kw in low
+
+
+TAGGED_VERSION = re.compile(r"(?:^|[-_.])[vV](\d+(?:(?:\.|build)\d+)+)")
+DOTTED_NUMBER = re.compile(r"\d+(?:(?:\.|build)\d+)+")
+
+
+def asset_version(name: str) -> tuple[int, ...]:
+    """Version numbers found in an asset name. Mirrors ReleaseAssetNames.version in the app."""
+    stem = name.rsplit(".", 1)[0]
+    tagged = TAGGED_VERSION.search(stem)
+    found = tagged or DOTTED_NUMBER.search(stem)
+    if not found:
+        return ()
+    return tuple(int(part) for part in re.split(r"\.|build", found.group(1 if tagged else 0)))
 
 
 def pick_asset(assets: list[dict], keyword: str) -> dict | None:
@@ -218,7 +232,10 @@ def pick_asset(assets: list[dict], keyword: str) -> dict | None:
         candidates = prefix_hits or hits
 
     # F-Droid flavors can ship under a different package name, so use the regular build when both exist.
-    non_fdroid = [a for a in candidates if "fdroid" not in (a.get("name") or "").lower()]
+    non_fdroid = [
+        a for a in candidates
+        if not any(flavor in (a.get("name") or "").lower() for flavor in ("fdroid", "huawei"))
+    ]
     if non_fdroid:
         candidates = non_fdroid
 
@@ -238,10 +255,17 @@ def pick_asset(assets: list[dict], keyword: str) -> dict | None:
             base -= 15
         return base
 
-    return max(candidates, key=score)
+    def rank(asset: dict) -> tuple:
+        name = (asset.get("name") or "").lower()
+        runs_on_phones = "x86" not in name or "universal" in name
+        regular = not any(tag in name for tag in ("-legacy", "_legacy", "-lite", "_lite"))
+        # One release can hold several versions of the same app, so the newest beats list order.
+        return runs_on_phones, regular, asset_version(name), score(asset)
+
+    return max(candidates, key=rank)
 
 
-def normalize_version(tag: str, asset_name: str) -> str:
+def normalize_version(tag: str, asset_name: str, updated_at: str = "") -> str:
     tag = (tag or "").strip()
     stem = re.sub(r"\.apk$", "", asset_name or "", flags=re.IGNORECASE)
     # Multi-app bundle releases (e.g., morphe-apps-v2026.12.19) carry per-app version in asset_name.
@@ -252,7 +276,12 @@ def normalize_version(tag: str, asset_name: str) -> str:
         m_date = re.search(r"(\d{4}\.\d{2}\.\d{2})$", stem)
         if m_date:
             return m_date.group(1)
-    if tag and tag.lower() != "latest":
+    # A date used as a tag (260820, 20261201) says nothing about the app; the file name does.
+    if re.fullmatch(r"\d{6,8}(?:-\d+)?", tag):
+        m_named = re.search(r"-[vV](\d+(?:\.\d+)+)", stem)
+        if m_named:
+            return m_named.group(1)
+    if tag and tag.lower() not in ("latest", "all"):
         # Monorepo tag like "photos-v1.3.72" or "com.akylas.documentscanner/android/github/2.00.3/169"
         if "/" in tag:
             m_slash = re.search(r"/(\d+\.\d+(?:\.\d+)*)(?:/|$)", tag)
@@ -262,8 +291,10 @@ def normalize_version(tag: str, asset_name: str) -> str:
         if m_prefixed:
             return m_prefixed.group(1)
         return tag[1:] if tag[0] in "vV" else tag
-    match = re.search(r"[vV](\d[\d.]*)", stem)
-    return match.group(1).rstrip(".-") if match else "Latest"
+    match = re.search(r"(?:^|[-_.])[vV](\d+(?:\.\d+)+)", stem)
+    if match:
+        return match.group(1).rstrip(".-")
+    return updated_at.strip() or "Latest"
 
 
 def human_size(size: int) -> str:
@@ -312,6 +343,7 @@ class Resolver:
                     "name": a.get("name", ""),
                     "size": int(a.get("size") or 0),
                     "url": a.get("browser_download_url", ""),
+                    "date": (a.get("updated_at") or "")[:10],
                 }
                 for a in data.get("assets") or []
             ]
@@ -327,7 +359,7 @@ class Resolver:
             for link in (release.get("assets") or {}).get("links") or []:
                 url = link.get("direct_asset_url") or link.get("url") or ""
                 name = link.get("name") or url.rsplit("/", 1)[-1]
-                assets.append({"name": name, "size": 0, "url": url})
+                assets.append({"name": name, "size": 0, "url": url, "date": (release.get("released_at") or "")[:10]})
         elif kind == "codeberg":
             data = self.fetcher.json(
                 f"https://codeberg.org/api/v1/repos/{repo}/releases/latest",
@@ -339,6 +371,7 @@ class Resolver:
                     "name": a.get("name", ""),
                     "size": int(a.get("size") or 0),
                     "url": a.get("browser_download_url", ""),
+                    "date": (a.get("created_at") or "")[:10],
                 }
                 for a in data.get("assets") or []
             ]
@@ -378,12 +411,16 @@ class Resolver:
                     "name": a.get("name", ""),
                     "size": int(a.get("size") or 0),
                     "url": a.get("browser_download_url", ""),
+                    "date": (a.get("updated_at") or "")[:10],
                 }
                 for a in rel.get("assets") or []
             ]
             if pick_asset(rassets, keyword) is not None:
                 return rtag or "latest", rassets
         return self.releases(kind, repo)
+
+    def nullforge(self) -> dict:
+        return self.fetcher.json(nullforge.INDEX_URL, "nullforge-index")
 
     def fdroid(self, package: str) -> tuple[str, str]:
         data = self.fetcher.json(
@@ -414,10 +451,18 @@ def _resolve_one(source: dict, resolver: Resolver) -> tuple[dict | None, dict | 
     download_url = ""
     version = "Latest"
     size = "Varies"
+    updated_at = ""
     rel_info: tuple[str, str, list[dict]] | None = None
 
     try:
-        if spec.get("direct_url"):
+        if kind == "nullforge":
+            build = nullforge.build_for(resolver.nullforge(), spec.get("app", ""), spec.get("brand", ""))
+            if build:
+                kind, repo, keyword = "github", nullforge.REPO, build["keyword"]
+                download_url, version, updated_at = build["url"], build["version"], build["date"]
+                size = human_size(build["size"])
+                package = build["package"] or package
+        elif spec.get("direct_url"):
             download_url = spec["direct_url"]
             version = normalize_version("", download_url)
         elif kind == "fdroid":
@@ -425,34 +470,10 @@ def _resolve_one(source: dict, resolver: Resolver) -> tuple[dict | None, dict | 
         else:
             tag_prefix = (spec.get("tag_prefix") or "").strip()
             best = None
-            resolved_repo = repo
-            resolved_tag = "latest"
-            resolved_assets: list[dict] = []
-            try:
-                tag, assets = resolver.releases_matching(kind, repo, keyword, tag_prefix)
-                resolved_tag, resolved_assets = tag, assets
-                best = pick_asset(assets, keyword)
-            except Exception:
-                if kind != "github" or repo.lower() != MORPHE_PRIMARY_REPO.lower():
-                    raise
-
-            # Fallback to verified secondary Morphe mirrors if primary missed or failed
-            if best is None and kind == "github" and repo.lower() == MORPHE_PRIMARY_REPO.lower() and keyword:
-                for mirror_repo in SECONDARY_MORPHE_MIRRORS:
-                    try:
-                        m_tag, m_assets = resolver.releases_matching("github", mirror_repo, keyword, "")
-                        m_best = pick_asset(m_assets, keyword)
-                        if m_best is not None:
-                            resolved_repo = mirror_repo
-                            resolved_tag = m_tag
-                            resolved_assets = m_assets
-                            best = m_best
-                            break
-                    except Exception:
-                        continue
-
-            if resolved_repo:
-                rel_info = (resolved_repo.lower(), resolved_tag, resolved_assets)
+            resolved_tag, resolved_assets = resolver.releases_matching(kind, repo, keyword, tag_prefix)
+            best = pick_asset(resolved_assets, keyword)
+            if repo:
+                rel_info = (repo.lower(), resolved_tag, resolved_assets)
             if best is None:
                 if allow_pending:
                     version = "Queued"
@@ -462,10 +483,10 @@ def _resolve_one(source: dict, resolver: Resolver) -> tuple[dict | None, dict | 
                     version, download_url = resolver.fdroid(package)
                     kind = "fdroid"
             else:
-                repo = resolved_repo
                 download_url = best["url"]
+                updated_at = best.get("date") or ""
                 size = human_size(best["size"])
-                version = normalize_version(resolved_tag, best["name"])
+                version = normalize_version(resolved_tag, best["name"], updated_at)
     except Exception as exc:  # noqa: BLE001
         if allow_pending:
             version = "Queued"
@@ -495,6 +516,8 @@ def _resolve_one(source: dict, resolver: Resolver) -> tuple[dict | None, dict | 
         "downloadUrl": download_url,
         "releaseKeyword": keyword,
         "_kind": kind,
+        "_added": source.get("added_at") or "",
+        "_updated": updated_at,
         "_summary": summary,
         "_screenshots": screenshots,
     }
@@ -554,6 +577,8 @@ def to_legacy(app: dict) -> dict:
         "author": app["author"],
         "screenshots": app.get("_screenshots") or [],
         "officialSite": repo_url(kind, repo, app["package"]),
+        "addedAt": app.get("_added") or "",
+        "updatedAt": app.get("_updated") or "",
     }
 
 
@@ -666,7 +691,40 @@ def write_plane(out: Path, apps: list[dict], extras: dict, sources: dict, failur
 # Self-test / CLI
 # ---------------------------------------------------------------------------
 
+def merge_approved(sources: dict, approved: list[dict]) -> int:
+    """Add apps accepted on the owner dashboard. An entry already in sources.json wins."""
+    apps = sources.setdefault("apps", [])
+
+    def keys(app: dict) -> set[str]:
+        source = app.get("source") or {}
+        where = (source.get("repo") or source.get("package") or "").lower()
+        return {app.get("id", ""), f"{source.get('kind', 'github')}:{where}"}
+
+    taken = set().union(*(keys(app) for app in apps)) if apps else set()
+    added = 0
+    for app in approved:
+        if keys(app) & taken:
+            continue
+        apps.append(app)
+        taken |= keys(app)
+        added += 1
+    return added
+
+
+def fetch_approved(api_url: str) -> list[dict]:
+    # A failure stops the build, so accepted apps never drop out of the published catalog.
+    request = urllib.request.Request(api_url.rstrip("/") + "/catalog/approved", headers={"User-Agent": "handset-catalog-bot"})
+    with urllib.request.urlopen(request, timeout=30) as response:
+        return json.loads(response.read())["apps"]
+
+
 def self_test() -> int:
+    merged = {"apps": [{"id": "a", "source": {"kind": "github", "repo": "Own/A"}}]}
+    extra = [
+        {"id": "a2", "source": {"kind": "github", "repo": "own/a"}},
+        {"id": "b", "source": {"kind": "github", "repo": "own/b"}},
+    ]
+    assert merge_approved(merged, extra) == 1 and [app["id"] for app in merged["apps"]] == ["a", "b"]
     sample = [
         {
             "id": "newpipe", "name": "NewPipe", "icon": "https://example.org/i.png",
@@ -696,6 +754,9 @@ def self_test() -> int:
     assert normalize_version("morphe-apps-v2026.12.19", "youtube-morphe-v21.23.492-arm64-v8a-2026.12.15.apk") == "21.23.492"
     assert normalize_version("photos-v1.3.72", "ente-photos-v1.3.72.apk") == "1.3.72"
     assert normalize_version("com.akylas.documentscanner/android/github/2.00.3/169", "app-arm64-v8a-release.apk") == "2.00.3"
+    assert normalize_version("all", "discord-reseam.apk", "2026-12-25") == "2026-12-25"
+    assert normalize_version("all", "instagram-arm64-v8a-reseam.apk", "2026-12-25") == "2026-12-25"
+    assert normalize_version("260820", "tiktok-kveld9-v48.3.3-arm64-v8a.apk") == "48.3.3"
     picked_music = pick_asset(
         [
             {"name": "amazon_music-morphe-v26.36.1-universal-2026.12.15.apk", "size": 1, "url": "u1"},
@@ -704,8 +765,48 @@ def self_test() -> int:
         "music-morphe",
     )
     assert picked_music and picked_music["name"].startswith("music-morphe"), picked_music
+    tiktok_lite_assets = [
+        {"name": "tiktok_lite-morphe-v47.8.2-arm64-v8a-2026.12.15.apk", "size": 1, "url": "u1"},
+    ]
+    assert pick_asset(tiktok_lite_assets, "tiktok-") is None
+    assert pick_asset(tiktok_lite_assets, "tiktok_lite-") is not None
+    versions = [
+        {"name": "youtube-universal-morphe-v21.30.216.apk", "size": 1, "url": "old"},
+        {"name": "youtube-universal-morphe-v21.35.448.apk", "size": 1, "url": "new"},
+        {"name": "youtube-x86-morphe-v22.0.1.apk", "size": 1, "url": "x86"},
+    ]
+    assert pick_asset(versions, "youtube-")["url"] == "new"
+    assert pick_asset(list(reversed(versions)), "youtube-")["url"] == "new"
+    nullforge_self_test()
     print("self-test ok")
     return 0
+
+
+def nullforge_self_test() -> None:
+    def build(tag: str, release: str, patches: int, source_ref: int = 0) -> dict:
+        return {"releaseType": release, "publishedAt": tag, "patchSourceRef": source_ref, "patchSetRef": patches,
+                "assets": [{"name": f"app-x-v{tag}-all.apk", "arch": "all", "browser_download_url": tag}]}
+
+    def app(key: str, brand: str, builds: list) -> dict:
+        return {"appKey": key, "appName": key, "brands": [{"brandKey": brand, "builds": builds}]}
+
+    index = {
+        "patchSourceSets": [["someone/patches.mpp"], ["someone/app-release.apk"]],
+        "patchSets": [["Hide ads", "Remove premium upsell"], ["Unlock premium"], []],
+        "apps": [
+            app("clean", "x", [build("1", "stable", 0), build("2", "beta", 0)]),
+            app("unlock", "x", [build("1", "stable", 1)]),
+            app("betaonly", "x", [build("2", "beta", 0)]),
+            app("nonmpp", "x", [build("1", "stable", 2, source_ref=1)]),
+            app("official", nullforge.OFFICIAL, [build("1", "stable", 1)]),
+            app("netflix", "x", [build("1", "stable", 0)]),
+        ],
+    }
+    assert nullforge.blocks(["Hide ads", "Block ad telemetry", "In-house ad only", "Add button"]) == {
+        "ads": ["Hide ads"], "trackers": ["Block ad telemetry"],
+    }
+    picked = {key: found["url"] for key, _, _, found in nullforge.pick(index)}
+    assert picked == {"clean": "1", "unlock": "1", "betaonly": "2", "official": "1"}, picked
 
 
 def main() -> int:
@@ -728,6 +829,9 @@ def main() -> int:
         print(f"missing {sources_path}; run bootstrap_sources.py first", file=sys.stderr)
         return 2
     sources = json.loads(sources_path.read_text())
+    api_url = os.environ.get("HANDSET_API_URL", "")
+    if api_url:
+        print(f"added {merge_approved(sources, fetch_approved(api_url))} apps from the dashboard")
 
     if args.only:
         keep = {item.strip() for item in args.only.split(",") if item.strip()}
@@ -745,6 +849,13 @@ def main() -> int:
         return 3
 
     index = write_plane(Path(args.out), apps, extras, sources, failures + fetcher.warnings)
+    api = os.environ.get("HANDSET_API_URL", "").rstrip("/")
+    if api:
+        try:
+            votes = fetcher.json(f"{api}/votes", "votes")
+            (Path(args.out) / "votes.json").write_text(json.dumps(votes, separators=(",", ":")))
+        except Exception as exc:  # noqa: BLE001 - the catalog is still usable without votes
+            print(f"votes skipped: {exc}", file=sys.stderr)
     print(f"wrote {index['apps']} apps / {index['repos']} repos to {args.out}")
     if failures:
         print(f"{len(failures)} app(s) failed:", file=sys.stderr)

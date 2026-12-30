@@ -1,14 +1,18 @@
 name: Refresh Handset Catalog Data
 
+# Versions from 2.0.4 read shelf/, built by the pipeline in handset-store.
+# Versions up to 2.0.3 read the other files. old/ builds those with the code and the list 2.0.3 came out with.
+# Phones download the result from GitHub and jsDelivr.
 on:
   workflow_dispatch:
   push:
     branches:
       - main
     paths:
-      - "catalog-pipeline/**"
+      - "old/**"
+      - ".github/workflows/refresh.yml"
   schedule:
-    - cron: "30 4 * * *"
+    - cron: "17 */6 * * *"
 
 permissions:
   contents: write
@@ -27,22 +31,36 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Sync latest pipeline definitions from handset-store if available
-        run: |
-          for fn in sources.json build_catalog.py nullforge.py feedback.json controls.json prompts.json; do
-            curl -fsSL --retry 4 --retry-delay 3 --retry-all-errors "https://raw.githubusercontent.com/sunraku-dev7/handset-store/main/catalog-pipeline/$fn" -o "catalog-pipeline/$fn.new" && mv "catalog-pipeline/$fn.new" "catalog-pipeline/$fn"
-          done
+      - uses: actions/checkout@v4
+        with:
+          repository: sunraku-dev7/handset-store
+          path: store
 
-      - name: Build data plane
+      - name: Build the files for versions up to 2.0.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          HANDSET_REPO: sunraku-dev7/handset-store
+          HANDSET_API_URL: https://handset-api.handset-store.workers.dev
+        run: python3 old/build_catalog.py --out dist --min-apps 400
+
+      - name: Build the catalog
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           HANDSET_REPO: sunraku-dev7/handset-store
           HANDSET_API_URL: https://handset-api.handset-store.workers.dev
         run: |
-          python3 catalog-pipeline/build_catalog.py --out dist --min-apps 80
+          set -euo pipefail
+          # Until handset-store has the pipeline that writes shelf/, only the old files are published.
+          if [ -f store/catalog-pipeline/FORMAT.md ]; then
+            python3 store/catalog-pipeline/build_catalog.py --out new --min-apps 1000
+            cp -r new/shelf dist/shelf
+          fi
           for extra in feedback.json controls.json prompts.json; do
-            if [ -f "catalog-pipeline/$extra" ]; then
-              cp "catalog-pipeline/$extra" "dist/$extra"
+            cp "store/catalog-pipeline/$extra" "dist/$extra"
+          done
+          for asset in jobs.json originals.json prices.json trackers.json; do
+            if [ -f "store/app/src/main/assets/$asset" ]; then
+              cp "store/app/src/main/assets/$asset" "dist/$asset"
             fi
           done
           python3 - << 'PY'
@@ -98,6 +116,7 @@ jobs:
           time.sleep(5)
           repo = os.environ["REPO_SLUG"]
           primary = [
+              f"/gh/{repo}@data/shelf/now.json",
               f"/gh/{repo}@data/apps.json",
               f"/gh/{repo}@data/index.json",
               f"/gh/{repo}@data/feedback.json",
@@ -119,7 +138,3 @@ jobs:
               except Exception as exc:
                   print("Purge warning:", exc)
           PY
-
-      - name: Warm Cloudflare backup mirror
-        if: success()
-        run: curl -fsS -A "handset-data-bot" "https://handset-catalog.handset-store.workers.dev/__sync" || true
