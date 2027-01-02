@@ -1,0 +1,2743 @@
+[
+ {
+  "job": "Music streaming",
+  "instead": "Spotify",
+  "genres": [
+   "MUSIC_AND_AUDIO"
+  ],
+  "apps": "\\b(youtube|yt) ?music\\b|\\bspotify\\b|music streaming|stream(ing)? music|ytmusic|innertube",
+  "play": "stream|songs|playlists|millions of",
+  "known": {
+   "com.spotify.music": "Spotify",
+   "com.apple.android.music": "Apple Music",
+   "com.jio.media.jiobeats": "JioSaavn",
+   "com.gaana": "Gaana",
+   "com.google.android.apps.youtube.music": "YouTube Music",
+   "deezer.android.app": "Deezer",
+   "com.aspiro.tidal": "Tidal",
+   "com.amazon.mp3": "Amazon Music",
+   "com.soundcloud.android": "SoundCloud",
+   "com.pandora.android": "Pandora"
+  },
+  "best": [
+   "metrolist",
+   "outertune",
+   "simpmusic",
+   "spotube",
+   "bitchord",
+   "musify",
+   "opentune",
+   "openspot-music-app",
+   "bloomee",
+   "blazify",
+   "stash"
+  ],
+  "skip": [
+   "ad-silence",
+   "ad-free",
+   "noutube",
+   "soundcrowd"
+  ],
+  "plan": "spotify"
+ },
+ {
+  "job": "Podcasts",
+  "instead": "Pocket Casts",
+  "genres": [
+   "MUSIC_AND_AUDIO",
+   "NEWS_AND_MAGAZINES"
+  ],
+  "apps": "\\bpodcasts?\\b",
+  "play": "\\bpodcasts?\\b",
+  "known": {
+   "au.com.shiftyjelly.pocketcasts": "Pocket Casts",
+   "fm.castbox.audiobook.radio.podcast": "Castbox",
+   "com.bambuna.podcastaddict": "Podcast Addict"
+  },
+  "best": [
+   "antennapod"
+  ],
+  "skip": [],
+  "plan": "pocket_casts"
+ },
+ {
+  "job": "Audiobooks",
+  "instead": "Audible",
+  "genres": [
+   "BOOKS_AND_REFERENCE"
+  ],
+  "apps": "\\baudio ?books?\\b",
+  "play": "\\baudio ?books?\\b",
+  "known": {
+   "com.audible.application": "Audible"
+  },
+  "best": [
+   "voice"
+  ],
+  "skip": [],
+  "plan": "audible"
+ },
+ {
+  "job": "Music player",
+  "instead": "Poweramp",
+  "genres": [
+   "MUSIC_AND_AUDIO"
+  ],
+  "apps": "(local|offline) music|music player",
+  "play": "music player|mp3 player|equalizer",
+  "known": {
+   "com.maxmpz.audioplayer": "Poweramp",
+   "in.krosbits.musicolet": "Musicolet",
+   "app.symfonik.music.player": "Symfonium"
+  },
+  "best": [
+   "auxio",
+   "gramophone",
+   "namida"
+  ],
+  "skip": [
+   "vlc",
+   "finamp",
+   "subtracks",
+   "pixelplayeross"
+  ],
+  "plan": "poweramp"
+ },
+ {
+  "job": "YouTube without ads",
+  "instead": "YouTube Premium",
+  "genres": [
+   "VIDEO_PLAYERS"
+  ],
+  "apps": "\\byoutube (client|front-?end|app|player)|(lightweight|alternative|libre) youtube|client for youtube|watch youtube|\\byoutube,? (and|&) youtube +music (\\w+ )?(client|app|player)|youtube (\\w+ )?client",
+  "play": "\\byoutube\\b",
+  "known": {
+   "com.google.android.youtube": "YouTube"
+  },
+  "best": [
+   "newpipe",
+   "pipepipe",
+   "libretube",
+   "materialious",
+   "smarttube",
+   "newpipe-bravepipeproject",
+   "wizestream"
+  ],
+  "skip": [
+   "stream-tube-desktop",
+   "ytpro"
+  ],
+  "plan": "youtube"
+ },
+ {
+  "job": "Document scanner",
+  "instead": "CamScanner",
+  "genres": [
+   "PRODUCTIVITY",
+   "BUSINESS"
+  ],
+  "apps": "document scanner|scan (your )?documents|documents? scanning|scans? to pdf|\\bpdf scanner",
+  "play": "scan(ner)?\\b.*(document|pdf)|(document|pdf).*scan",
+  "known": {
+   "com.intsig.camscanner": "CamScanner",
+   "com.adobe.scan.android": "Adobe Scan",
+   "com.microsoft.office.officelens": "Microsoft Lens"
+  },
+  "best": [
+   "oss-documentscanner",
+   "openscan",
+   "makeacopy",
+   "fairscan"
+  ],
+  "skip": [],
+  "plan": "camscanner"
+ },
+ {
+  "job": "Run and ride tracking",
+  "instead": "Strava",
+  "genres": [
+   "HEALTH_AND_FITNESS",
+   "SPORTS"
+  ],
+  "apps": "(track|record)[^.]{0,40}(\\brun|cycl|\\bride|sport|outdoor)|(running|cycling|sports?) (tracker|app|tracking)",
+  "play": "\\brun(ning)?\\b|cycling|\\bride\\b|\\bgps\\b",
+  "known": {
+   "com.strava": "Strava",
+   "com.fitnesskeeper.runkeeper.pro": "Runkeeper",
+   "com.nike.plusgps": "Nike Run Club",
+   "com.runtastic.android": "adidas Running"
+  },
+  "best": [
+   "fitotrack",
+   "runnerup",
+   "osmtracker"
+  ],
+  "skip": [],
+  "partly": [
+   "osmtracker"
+  ],
+  "plan": "strava"
+ },
+ {
+  "job": "Workout log",
+  "instead": "Hevy",
+  "genres": [
+   "HEALTH_AND_FITNESS"
+  ],
+  "apps": "\\bgym\\b|workout|weight ?lifting|strength training",
+  "play": "\\bgym\\b|workout|lifting",
+  "known": {
+   "com.hevy": "Hevy"
+  },
+  "best": [
+   "liftlog",
+   "flexify",
+   "wger-workout-manager"
+  ],
+  "skip": [],
+  "plan": "hevy"
+ },
+ {
+  "job": "AI chat",
+  "instead": "ChatGPT",
+  "genres": [
+   "PRODUCTIVITY"
+  ],
+  "apps": "\\b(llms?|language models?)\\b.{0,60}(phone|device|local|offline|chat)|(offline|local|on-device) (ai|llm)",
+  "play": "\\bai (chat|assistant)|chatbot",
+  "known": {
+   "com.openai.chatgpt": "ChatGPT",
+   "com.anthropic.claude": "Claude",
+   "com.google.android.apps.bard": "Gemini"
+  },
+  "best": [
+   "pocketpal-ai",
+   "kelivo",
+   "rikkahub",
+   "gptmobile",
+   "agora"
+  ],
+  "skip": [
+   "mika",
+   "pokeclaw",
+   "solomd",
+   "lotti",
+   "weblibre",
+   "calibraw"
+  ]
+ },
+ {
+  "job": "Photo backup",
+  "instead": "Google One",
+  "genres": [
+   "PHOTOGRAPHY"
+  ],
+  "apps": "(photos?|pictures?).{0,50}(backup|back up|self-?host|encrypted)|google photos",
+  "play": "back ?up.{0,30}photos|photos.{0,40}back ?up",
+  "known": {
+   "com.google.android.apps.photos": "Google Photos"
+  },
+  "best": [
+   "ente-photos",
+   "immich",
+   "pho"
+  ],
+  "skip": [
+   "photok"
+  ]
+ },
+ {
+  "job": "Photo editor",
+  "instead": "PicsArt",
+  "genres": [
+   "PHOTOGRAPHY",
+   "ART_AND_DESIGN"
+  ],
+  "apps": "(photo|image|picture) edit|edit(ing)? (photos|images|pictures)",
+  "play": "photo|collage|edit",
+  "known": {
+   "com.picsart.studio": "PicsArt",
+   "com.niksoftware.snapseed": "Snapseed",
+   "com.adobe.lrmobile": "Lightroom",
+   "com.canva.editor": "Canva"
+  },
+  "best": [
+   "image-toolbox"
+  ],
+  "skip": [
+   "onebox"
+  ],
+  "partly": [
+   "image-toolbox"
+  ],
+  "plan": "picsart"
+ },
+ {
+  "job": "Video editor",
+  "instead": "CapCut",
+  "genres": [
+   "VIDEO_PLAYERS",
+   "PHOTOGRAPHY"
+  ],
+  "apps": "video edit",
+  "play": "video (edit|maker)",
+  "known": {
+   "com.lemon.lvoverseas": "CapCut",
+   "com.camerasideas.instashot": "InShot",
+   "com.nexstreaming.app.kinemasterfree": "KineMaster"
+  },
+  "best": [
+   "librecuts-beta"
+  ],
+  "skip": [],
+  "plan": "capcut"
+ },
+ {
+  "job": "PDF reader",
+  "instead": "Xodo",
+  "genres": [
+   "PRODUCTIVITY",
+   "BUSINESS",
+   "TOOLS"
+  ],
+  "apps": "\\bpdf\\b.{0,30}(reader|viewer|edit|annotat)",
+  "play": "\\bpdf\\b",
+  "known": {
+   "com.xodo.pdf.reader": "Xodo",
+   "com.adobe.reader": "Adobe Acrobat"
+  },
+  "best": [
+   "mj-pdf",
+   "librera-reader",
+   "ma-pdf"
+  ],
+  "skip": [],
+  "plan": "xodo"
+ },
+ {
+  "job": "E-book reader",
+  "instead": "Moon+ Reader",
+  "genres": [
+   "BOOKS_AND_REFERENCE"
+  ],
+  "apps": "(e-?books?|epub|book) ?(reader|viewer)|read(ing)? (e-?books|epub)",
+  "play": "e-?book|epub|reader",
+  "known": {
+   "com.flyersoft.moonreader": "Moon+ Reader",
+   "com.flyersoft.moonreaderp": "Moon+ Reader Pro",
+   "com.amazon.kindle": "Kindle"
+  },
+  "best": [
+   "koreader",
+   "readest",
+   "librera-reader",
+   "episteme",
+   "book-s-story",
+   "myne",
+   "orion-viewer"
+  ],
+  "skip": [
+   "olib-mobile",
+   "myne"
+  ],
+  "plan": "moon_reader"
+ },
+ {
+  "job": "Office documents",
+  "instead": "WPS Office",
+  "genres": [
+   "PRODUCTIVITY",
+   "BUSINESS"
+  ],
+  "apps": "office suite|libreoffice|opendocument|office documents",
+  "play": "\\boffice\\b|spreadsheet|\\bdocx?\\b",
+  "known": {
+   "cn.wps.moffice_eng": "WPS Office",
+   "com.microsoft.office.word": "Microsoft Word",
+   "com.microsoft.office.officehubrow": "Microsoft 365"
+  },
+  "best": [
+   "opendocument-reader"
+  ],
+  "skip": [
+   "droiddesk"
+  ],
+  "plan": "wps_office"
+ },
+ {
+  "job": "To-do list",
+  "instead": "Todoist",
+  "genres": [
+   "PRODUCTIVITY"
+  ],
+  "apps": "to-?do list|to-?do app|todo\\b|task (manager|list|management)",
+  "play": "to-?do|\\btasks?\\b|habit",
+  "known": {
+   "com.todoist": "Todoist",
+   "com.ticktick.task": "TickTick",
+   "com.anydo": "Any.do"
+  },
+  "best": [
+   "tasks-org",
+   "super-productivity",
+   "mindwtr",
+   "alkaa",
+   "snaptick",
+   "flux"
+  ],
+  "skip": [
+   "taskmanager"
+  ],
+  "plan": "todoist"
+ },
+ {
+  "job": "Notes",
+  "instead": "Evernote",
+  "genres": [
+   "PRODUCTIVITY"
+  ],
+  "apps": "\\bnotes? ?(app|taking|-taking|editor|book)|take notes|notepad|markdown note|for notes",
+  "play": "\\bnotes?\\b|notebook",
+  "known": {
+   "com.evernote": "Evernote",
+   "com.google.android.keep": "Google Keep",
+   "notion.id": "Notion",
+   "com.microsoft.office.onenote": "OneNote"
+  },
+  "best": [
+   "joplin",
+   "notesnook",
+   "standard-notes",
+   "notallyx",
+   "simplenote",
+   "moememos",
+   "logseq",
+   "appflowy",
+   "anytype-kotlin",
+   "siyuan",
+   "nextcloud-notes"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Budget and expenses",
+  "instead": "YNAB",
+  "genres": [
+   "FINANCE"
+  ],
+  "apps": "\\b(expenses?|budget(ing)?)\\b",
+  "play": "\\b(expenses?|budget(ing)?)\\b",
+  "known": {
+   "com.youneedabudget.evergreen.app": "YNAB"
+  },
+  "best": [
+   "my-expenses",
+   "pennywise",
+   "monekin",
+   "oinkoin",
+   "sossoldi",
+   "buckwheat",
+   "money-manager-ex",
+   "waterfly-iii"
+  ],
+  "skip": [],
+  "plan": "ynab"
+ },
+ {
+  "job": "File manager",
+  "instead": "Solid Explorer",
+  "genres": [
+   "TOOLS",
+   "PRODUCTIVITY",
+   "BUSINESS"
+  ],
+  "apps": "file (manager|explorer|browser)",
+  "play": "file (manager|explorer)",
+  "known": {
+   "pl.solidexplorer2": "Solid Explorer",
+   "com.estrongs.android.pop": "ES File Explorer",
+   "ru.zdevs.zarchiver": "ZArchiver"
+  },
+  "best": [
+   "material-files",
+   "amaze-file-manager",
+   "fossify-file-manager"
+  ],
+  "skip": [
+   "teledrive",
+   "mp-manager"
+  ]
+ },
+ {
+  "job": "Keyboard",
+  "instead": "Gboard",
+  "genres": [
+   "TOOLS",
+   "PRODUCTIVITY",
+   "PERSONALIZATION"
+  ],
+  "apps": "\\bkeyboard (app|for android)?|input method",
+  "play": "\\bkeyboard\\b",
+  "known": {
+   "com.google.android.inputmethod.latin": "Gboard",
+   "com.touchtype.swiftkey": "SwiftKey"
+  },
+  "best": [
+   "florisboard",
+   "futo-keyboard",
+   "leantype-keyboard",
+   "heliboard",
+   "anysoftkeyboard",
+   "urik-keyboard",
+   "wm-keyboard"
+  ],
+  "skip": [
+   "xtmapper",
+   "usb-hid-client"
+  ]
+ },
+ {
+  "job": "Home screen launcher",
+  "instead": "Nova Launcher Prime",
+  "genres": [
+   "PERSONALIZATION",
+   "TOOLS"
+  ],
+  "apps": "(home ?screen|android|minimalist?|open[- ]source|based|search-focused|focused|text|lightweight).{0,24} launcher\\b|\\blauncher for android|launcher3",
+  "play": "\\blauncher\\b|home ?screen",
+  "known": {
+   "com.teslacoilsw.launcher": "Nova Launcher",
+   "bitpit.launcher": "Niagara Launcher",
+   "ginlemon.flowerfree": "Smart Launcher",
+   "com.sec.android.app.launcher": "Samsung One UI Home"
+  },
+  "best": [
+   "lawnchair",
+   "kvaesitso",
+   "olauncher",
+   "kiss-launcher",
+   "inkos",
+   "escape-launcher",
+   "fokus-launcher",
+   "super-launcher",
+   "launcher"
+  ],
+  "skip": [
+   "headwind-mdm-agent",
+   "ltvlauncher"
+  ],
+  "plan": "nova_launcher"
+ },
+ {
+  "job": "Browser",
+  "instead": "Chrome",
+  "genres": [
+   "COMMUNICATION",
+   "TOOLS"
+  ],
+  "apps": "web browser|browser (for android|based)|(private|privacy|secure).{0,20} browser",
+  "play": "\\bbrowser\\b",
+  "known": {
+   "com.android.chrome": "Chrome",
+   "com.sec.android.app.sbrowser": "Samsung Internet",
+   "com.microsoft.emmx": "Edge",
+   "com.opera.browser": "Opera",
+   "com.UCMobile.intl": "UC Browser",
+   "com.duckduckgo.mobile.android": "DuckDuckGo"
+  },
+  "best": [
+   "brave-browser",
+   "ironfox",
+   "cromite",
+   "iceraven-browser"
+  ],
+  "skip": [
+   "floccus-bookmark-sync",
+   "plainapp",
+   "screenstream"
+  ]
+ },
+ {
+  "job": "Password manager",
+  "instead": "LastPass",
+  "genres": [
+   "PRODUCTIVITY",
+   "TOOLS"
+  ],
+  "apps": "password (manager|safe|vault)",
+  "play": "password",
+  "known": {
+   "com.lastpass.lpandroid": "LastPass",
+   "com.dashlane": "Dashlane",
+   "com.onepassword.android": "1Password"
+  },
+  "best": [
+   "bitwarden",
+   "keepassdx",
+   "aliasvault",
+   "authpass",
+   "password-store",
+   "keypass",
+   "monica"
+  ],
+  "skip": [
+   "wifi-password-manager"
+  ]
+ },
+ {
+  "job": "Weather",
+  "instead": "AccuWeather",
+  "genres": [
+   "WEATHER"
+  ],
+  "apps": "\\bweather\\b",
+  "play": ".",
+  "known": {
+   "com.accuweather.android": "AccuWeather",
+   "com.weather.Weather": "The Weather Channel"
+  },
+  "best": [
+   "breezy-weather"
+  ],
+  "skip": [
+   "onair-sdr",
+   "fokus-launcher"
+  ],
+  "plan": "accuweather"
+ },
+ {
+  "job": "Spam call blocking",
+  "instead": "Truecaller",
+  "genres": [
+   "COMMUNICATION"
+  ],
+  "apps": "(block|spam).{0,30}\\bcalls?\\b|caller id",
+  "play": "caller id|spam",
+  "known": {
+   "com.truecaller": "Truecaller"
+  },
+  "best": [
+   "spamblocker",
+   "silence"
+  ],
+  "skip": [],
+  "plan": "truecaller"
+ },
+ {
+  "job": "Maps",
+  "instead": "Google Maps",
+  "genres": [
+   "MAPS_AND_NAVIGATION",
+   "TRAVEL_AND_LOCAL"
+  ],
+  "apps": "offline maps?|\\bmaps? (&|and) navigation|navigation app|openstreetmap",
+  "play": "\\bmaps?\\b|navigat",
+  "known": {
+   "com.google.android.apps.maps": "Google Maps",
+   "com.waze": "Waze"
+  },
+  "best": [
+   "organic-maps",
+   "osmand",
+   "comaps",
+   "vela",
+   "navit"
+  ],
+  "skip": [
+   "street-complete",
+   "mbcompass",
+   "every-door",
+   "vespucci"
+  ]
+ },
+ {
+  "job": "Phone automation",
+  "instead": "Tasker",
+  "genres": [
+   "TOOLS",
+   "PRODUCTIVITY"
+  ],
+  "apps": "automat(e|ion|ing)\\b.{0,40}(phone|device|task|android)|(phone|device|android|task) automation",
+  "play": "automat",
+  "known": {
+   "net.dinglisch.android.taskerm": "Tasker",
+   "com.arlosoft.macrodroid": "MacroDroid"
+  },
+  "best": [
+   "phoneprofilesplus"
+  ],
+  "skip": [],
+  "partly": [
+   "phoneprofilesplus"
+  ],
+  "plan": "tasker"
+ },
+ {
+  "job": "Flashcards",
+  "instead": "Duolingo",
+  "genres": [
+   "EDUCATION"
+  ],
+  "apps": "flash ?cards?|learn(ing)? .{0,20}(languages?|vocabulary|kanji)|language learning",
+  "play": "language|vocabulary|flash ?card",
+  "known": {
+   "com.duolingo": "Duolingo",
+   "com.quizlet.quizletandroid": "Quizlet"
+  },
+  "best": [
+   "ankidroid"
+  ],
+  "skip": [],
+  "partly": [
+   "ankidroid"
+  ]
+ },
+ {
+  "job": "Reddit",
+  "instead": "Reddit",
+  "genres": [
+   "SOCIAL"
+  ],
+  "apps": "\\breddit\\b.{0,20}(client|app)|client for reddit|for reddit",
+  "play": "\\breddit\\b",
+  "known": {
+   "com.reddit.frontpage": "Reddit"
+  },
+  "best": [
+   "infinity-for-reddit",
+   "redreader"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Private messages",
+  "instead": "WhatsApp",
+  "genres": [
+   "COMMUNICATION"
+  ],
+  "apps": "(private|secure|encrypted).{0,25} mess(ages|aging|enger)|messenger for android",
+  "play": "messag|messenger",
+  "known": {
+   "com.whatsapp": "WhatsApp",
+   "com.facebook.orca": "Messenger",
+   "com.snapchat.android": "Snapchat",
+   "com.viber.voip": "Viber",
+   "com.zing.zalo": "Zalo",
+   "jp.naver.line.android": "LINE"
+  },
+  "best": [
+   "signal-android",
+   "session",
+   "simplex-chat",
+   "conversations",
+   "bitchat",
+   "columba",
+   "trifa"
+  ],
+  "skip": [
+   "mattermost-beta",
+   "quik"
+  ]
+ },
+ {
+  "job": "Email",
+  "instead": "Gmail",
+  "genres": [
+   "COMMUNICATION",
+   "PRODUCTIVITY"
+  ],
+  "apps": "\\be-?mail (client|app|service)|\\bemail\\b",
+  "play": "\\be-?mail\\b",
+  "known": {
+   "com.google.android.gm": "Gmail",
+   "com.microsoft.office.outlook": "Outlook"
+  },
+  "best": [
+   "thunderbird-android",
+   "tutanota",
+   "fairemail",
+   "proton-mail",
+   "flectar-mail"
+  ],
+  "skip": [
+   "nymvpn",
+   "tyr"
+  ]
+ },
+ {
+  "job": "Song recognition",
+  "instead": "Shazam",
+  "genres": [],
+  "apps": "music recogni|identify (music|songs)",
+  "play": "(identify|recogni[sz]e|find) (any )?(songs?|music)|music recogni",
+  "known": {
+   "com.shazam.android": "Shazam",
+   "com.melodis.midomiMusicIdentifier.freemium": "SoundHound"
+  },
+  "best": [
+   "musicrecognizer",
+   "audire"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Private photo vault",
+  "instead": "Keepsafe",
+  "genres": [],
+  "apps": "photo vault|hide (your )?(private )?(files|photos)",
+  "play": "(photo|video|gallery) (vault|lock)|hide (photos|pictures|videos)",
+  "known": {
+   "com.kii.safe": "Keepsafe"
+  },
+  "best": [
+   "photok",
+   "amarok",
+   "droidfs"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Calculator",
+  "instead": "Google Calculator",
+  "genres": [],
+  "apps": "\\bcalculator\\b|calculate and convert",
+  "play": "\\bcalculator\\b|\\bcalc\\b",
+  "known": {
+   "com.google.android.calculator": "Google Calculator",
+   "com.sec.android.app.popupcalculator": "Samsung Calculator",
+   "com.miui.calculator": "Mi Calculator"
+  },
+  "best": [
+   "opencalc",
+   "fossify-calculator-beta",
+   "calcyou",
+   "unitto",
+   "qalculate",
+   "yetcalc",
+   "cutecalc"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Unit converter",
+  "instead": "",
+  "genres": [],
+  "apps": "unit convert",
+  "play": "unit convert|\\bconverter\\b.{0,40}\\bunits?\\b",
+  "known": {},
+  "best": [
+   "converter-now"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Currency converter",
+  "instead": "Xe",
+  "genres": [],
+  "apps": "currency convert|exchange rates?",
+  "play": "currency (convert|exchange)|exchange rates?",
+  "known": {
+   "com.xe.currency": "Xe"
+  },
+  "best": [
+   "currencies"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Focus timer",
+  "instead": "Forest",
+  "genres": [],
+  "apps": "pomodoro|productivity timer",
+  "play": "pomodoro|focus timer|stay focused",
+  "known": {
+   "cc.forestapp": "Forest"
+  },
+  "best": [
+   "tomato",
+   "goodtime"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Clock and alarm",
+  "instead": "Google Clock",
+  "genres": [],
+  "apps": "\\balarm\\b.{0,30}(clock|timer)|\\bclock app\\b",
+  "play": "alarm clock|\\balarms?\\b|stopwatch|\\bclock\\b",
+  "known": {
+   "com.google.android.deskclock": "Google Clock",
+   "com.sec.android.app.clockpackage": "Samsung Clock",
+   "droom.sleepIfUCan": "Alarmy"
+  },
+  "best": [
+   "clock-you",
+   "fossify-clock-beta",
+   "clock"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Habit tracker",
+  "instead": "Habitica",
+  "genres": [],
+  "apps": "\\bhabits?\\b",
+  "play": "\\bhabits?\\b",
+  "known": {
+   "com.habitrpg.android.habitica": "Habitica",
+   "com.habitnow": "HabitNow"
+  },
+  "best": [
+   "loop-habit-tracker",
+   "table-habit",
+   "habo",
+   "streak",
+   "habit-maker"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Calendar",
+  "instead": "Google Calendar",
+  "genres": [],
+  "apps": "calendar app|open source calendar|\\bcalendar\\b.{0,40}(schedule|events)|schedule.{0,40}calendar",
+  "play": "\\bcalendar\\b",
+  "known": {
+   "com.google.android.calendar": "Google Calendar",
+   "com.samsung.android.calendar": "Samsung Calendar",
+   "org.withouthat.acalendar": "aCalendar"
+  },
+  "best": [
+   "etar",
+   "fossify-calendar",
+   "kashcal"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Phone calls",
+  "instead": "Google Phone",
+  "genres": [],
+  "apps": "phone app|calling experience|\\bdialer\\b",
+  "play": "\\bdialer\\b|phone by google|phone calls?\\b",
+  "known": {
+   "com.google.android.dialer": "Google Phone",
+   "com.samsung.android.dialer": "Samsung Phone"
+  },
+  "best": [
+   "fossify-phone",
+   "koler"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Contacts",
+  "instead": "Google Contacts",
+  "genres": [],
+  "apps": "\\bmanage your contacts|\\bcontacts and sms|contacts? (app|manager)",
+  "play": "\\bcontacts\\b",
+  "known": {
+   "com.google.android.contacts": "Google Contacts",
+   "com.samsung.android.app.contacts": "Samsung Contacts"
+  },
+  "best": [
+   "fossify-contacts",
+   "connect-you"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Text messages",
+  "instead": "Google Messages",
+  "genres": [],
+  "apps": "\\bsms (messenger|app)|\\bsms/mms|android sms",
+  "play": "\\bsms\\b|\\btext messag",
+  "known": {
+   "com.google.android.apps.messaging": "Google Messages",
+   "com.samsung.android.messaging": "Samsung Messages",
+   "com.textra": "Textra"
+  },
+  "best": [
+   "fossify-messages",
+   "quik",
+   "dekusms"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Photo gallery",
+  "instead": "Samsung Gallery",
+  "genres": [],
+  "apps": "\\bgallery\\b|photo (viewer|management)",
+  "play": "\\bgallery\\b|photo (album|viewer)",
+  "known": {
+   "com.sec.android.gallery3d": "Samsung Gallery",
+   "com.miui.gallery": "Mi Gallery",
+   "com.google.android.apps.photosgo": "Gallery by Google"
+  },
+  "best": [
+   "fossify-gallery",
+   "aves",
+   "refra-iacobionut01",
+   "photon-gallery",
+   "lavender-photos"
+  ],
+  "skip": [
+   "gallery",
+   "gallery-for-photoprism"
+  ]
+ },
+ {
+  "job": "Camera",
+  "instead": "Google Camera",
+  "genres": [],
+  "apps": "\\bcamera app\\b",
+  "play": "\\bcamera\\b",
+  "known": {
+   "com.google.android.GoogleCamera": "Google Camera",
+   "com.sec.android.app.camera": "Samsung Camera"
+  },
+  "best": [
+   "libre-camera",
+   "fossify-camera",
+   "camera"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Video player",
+  "instead": "MX Player",
+  "genres": [],
+  "apps": "video player|media player",
+  "play": "video player|media player",
+  "known": {
+   "com.mxtech.videoplayer.ad": "MX Player",
+   "com.mxtech.videoplayer.pro": "MX Player Pro",
+   "video.player.videoplayer": "XPlayer",
+   "com.playit.videoplayer": "PLAYit"
+  },
+  "best": [
+   "vlc",
+   "nextplayer",
+   "mpvex",
+   "just",
+   "nova-video-player",
+   "mpv-android"
+  ],
+  "skip": [
+   "hghub"
+  ]
+ },
+ {
+  "job": "QR code scanner",
+  "instead": "QR & Barcode Scanner",
+  "genres": [],
+  "apps": "(qr|barcode).{0,20}scanner",
+  "play": "\\bqr\\b|barcode",
+  "known": {
+   "com.gamma.scan": "QR & Barcode Scanner",
+   "com.teacapps.barcodescanner": "QR & Barcode Scanner"
+  },
+  "best": [
+   "binary-eye",
+   "qr-scanner"
+  ],
+  "skip": [
+   "qralarm"
+  ]
+ },
+ {
+  "job": "Voice recorder",
+  "instead": "Easy Voice Recorder",
+  "genres": [],
+  "apps": "(voice|audio|sound) record",
+  "play": "(voice|audio|sound) record|\\brecorder\\b.{0,40}\\b(voice|audio)",
+  "known": {
+   "com.coffeebeanventures.easyvoicerecorder": "Easy Voice Recorder",
+   "com.google.android.apps.recorder": "Google Recorder",
+   "com.sec.android.app.voicenote": "Samsung Voice Recorder",
+   "com.android.soundrecorder": "Mi Recorder"
+  },
+  "best": [
+   "fossify-voice-recorder-beta",
+   "audio-recorder",
+   "echo"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Screen recorder",
+  "instead": "XRecorder",
+  "genres": [],
+  "apps": "screen record",
+  "play": "screen record",
+  "known": {
+   "videoeditor.videorecorder.screenrecorder": "XRecorder",
+   "com.hecorat.screenrecorder.free": "AZ Screen Recorder",
+   "com.miui.screenrecorder": "Mi Screen Recorder"
+  },
+  "best": [
+   "fadcam"
+  ],
+  "skip": [
+   "capturesposed"
+  ]
+ },
+ {
+  "job": "Call recorder",
+  "instead": "Cube ACR",
+  "genres": [],
+  "apps": "(record|recording) (phone )?calls?|call record",
+  "play": "call record",
+  "known": {
+   "com.catalinagroup.callrecorder": "Cube ACR"
+  },
+  "best": [
+   "shizucallrecorder"
+  ],
+  "skip": [
+   "bcr-gui"
+  ]
+ },
+ {
+  "job": "VPN",
+  "instead": "NordVPN",
+  "genres": [],
+  "apps": "(swiss|fast|secure|focused|modern) d?vpn|vpn (for (speed|privacy)|service)|vpn application",
+  "play": "\\bvpn\\b",
+  "known": {
+   "com.nordvpn.android": "NordVPN",
+   "com.expressvpn.vpn": "ExpressVPN",
+   "com.surfshark.vpnclient.android": "Surfshark",
+   "free.vpn.unblock.proxy.turbovpn": "Turbo VPN",
+   "com.fast.free.unblock.secure.vpn": "Secure VPN",
+   "org.hola.play": "Hola VPN",
+   "com.vpn.free.hotspot.secure.vpnify": "vpnify",
+   "app.ninjavpn.android": "Ninja VPN"
+  },
+  "best": [
+   "proton-vpn",
+   "mullvad-vpn",
+   "windscribe",
+   "ivpn",
+   "nymvpn",
+   "lantern"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Ad blocker",
+  "instead": "AdGuard",
+  "genres": [],
+  "apps": "\\bad(vert)?s? ?(&|and)? ?(content )?block|block(s|ing)? ads",
+  "play": "\\bad ?block|block(s|ing)? ads",
+  "known": {
+   "com.adguard.android": "AdGuard",
+   "org.adblockplus.adblockplussbrowser": "Adblock Plus",
+   "com.hsv.freeadblockerbrowser": "Free Adblocker Browser"
+  },
+  "best": [
+   "adaway",
+   "blockads",
+   "dnsnet",
+   "athena",
+   "personaldnsfilter",
+   "trackercontrol"
+  ],
+  "skip": [
+   "ad-free",
+   "ad-silence"
+  ],
+  "plan": "adguard"
+ },
+ {
+  "job": "Firewall",
+  "instead": "GlassWire",
+  "genres": [],
+  "apps": "\\bfirewall\\b",
+  "play": "\\bfirewall\\b",
+  "known": {
+   "com.glasswire.android": "GlassWire"
+  },
+  "best": [
+   "netguard",
+   "rethink-app",
+   "afwall",
+   "shizuwall",
+   "de1984"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Two-factor codes",
+  "instead": "Google Authenticator",
+  "genres": [],
+  "apps": "\\b2fa\\b|two-factor|\\botp codes?",
+  "play": "authenticator|\\b2fa\\b|two[- ]factor",
+  "known": {
+   "com.google.android.apps.authenticator2": "Google Authenticator",
+   "com.authy.authy": "Authy",
+   "com.azure.authenticator": "Microsoft Authenticator"
+  },
+  "best": [
+   "aegis-authenticator",
+   "stratum",
+   "2fas-android",
+   "freeotp",
+   "mauth"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Sending files nearby",
+  "instead": "SHAREit",
+  "genres": [],
+  "apps": "file sharing solution|airdrop between|share files across|file transfer|transfer files",
+  "play": "(share|transfer|send) (large )?files|file (share|sharing|transfer)",
+  "known": {
+   "com.lenovo.anyshare.gps": "SHAREit",
+   "cn.xender": "Xender",
+   "com.sand.airdroid": "AirDroid",
+   "com.estmob.android.sendanywhere": "Send Anywhere",
+   "com.yablio.sendfilestotv": "Send Files to TV",
+   "com.xiaomi.midrop": "ShareMe"
+  },
+  "best": [
+   "localsend",
+   "flying-carpet",
+   "warpinator-for-android",
+   "croc"
+  ],
+  "skip": [
+   "tellyscope"
+  ]
+ },
+ {
+  "job": "Folder sync",
+  "instead": "FolderSync",
+  "genres": [],
+  "apps": "\\bsyncthing\\b|file synchroni[sz]ation",
+  "play": "(folder|file)s?.{0,20}\\bsync|autosync|sync.{0,20}(folders|files)",
+  "known": {
+   "dk.tacit.android.foldersync.lite": "FolderSync",
+   "com.ttxapps.autosync": "Autosync",
+   "com.ttxapps.drivesync": "Autosync for Google Drive"
+  },
+  "best": [
+   "syncthing-android",
+   "basicsync"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Cloud storage",
+  "instead": "Google Drive",
+  "genres": [],
+  "apps": "\\bown ?cloud\\b.{0,20}server|nextcloud.{0,20}(files|sync)|cloud storage",
+  "play": "cloud storage|cloud drive|\\bcloud\\b.{0,30}(backup|files)",
+  "known": {
+   "com.google.android.apps.docs": "Google Drive",
+   "com.dropbox.android": "Dropbox",
+   "com.microsoft.skydrive": "OneDrive",
+   "com.dubox.drive": "TeraBox",
+   "mega.privacy.android.app": "MEGA",
+   "com.box.android": "Box"
+  },
+  "best": [
+   "nextcloud",
+   "owncloud",
+   "seafile"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Translator",
+  "instead": "Google Translate",
+  "genres": [],
+  "apps": "\\btranslat(or|ion app|e)\\b|translation models",
+  "play": "\\btranslat(e|or|ion)\\b",
+  "known": {
+   "com.google.android.apps.translate": "Google Translate",
+   "com.deepl.mobiletranslator": "DeepL",
+   "com.microsoft.translator": "Microsoft Translator",
+   "com.naver.labs.translator": "Papago"
+  },
+  "best": [
+   "translate-you",
+   "rtranslator",
+   "firefox-translator",
+   "da-translator"
+  ],
+  "skip": [
+   "quickdic"
+  ]
+ },
+ {
+  "job": "Dictionary",
+  "instead": "Merriam-Webster",
+  "genres": [],
+  "apps": "\\bdictionar(y|ies)\\b",
+  "play": "\\bdictionary\\b",
+  "known": {
+   "com.merriamwebster": "Merriam-Webster",
+   "com.dictionary": "Dictionary.com"
+  },
+  "best": [
+   "aard-2",
+   "quickdic",
+   "ciyue"
+  ],
+  "skip": [],
+  "plan": "merriam_webster"
+ },
+ {
+  "job": "News feeds",
+  "instead": "Feedly",
+  "genres": [
+   "NEWS_AND_MAGAZINES"
+  ],
+  "apps": "\\brss\\b|news reader|read news",
+  "play": "\\bnews\\b|\\brss\\b|headlines",
+  "known": {
+   "com.devhd.feedly": "Feedly",
+   "com.innologica.inoreader": "Inoreader",
+   "com.google.android.apps.magazines": "Google News",
+   "com.nis.app": "Inshorts",
+   "flipboard.app": "Flipboard",
+   "com.eterno": "Dailyhunt"
+  },
+  "best": [
+   "readyou",
+   "feeder",
+   "capy-reader",
+   "feedflow",
+   "twine"
+  ],
+  "skip": [
+   "rssaid"
+  ]
+ },
+ {
+  "job": "Read it later",
+  "instead": "Pocket",
+  "genres": [],
+  "apps": "read[- ]it[- ]later|save and classify articles|link (organizer|management)|bookmarks",
+  "play": "read (it )?later|save articles|\\bbookmarks?\\b",
+  "known": {
+   "com.ideashower.readitlater.pro": "Pocket",
+   "com.instapaper.android": "Instapaper",
+   "com.medium.reader": "Medium",
+   "io.raindrop.raindropio": "Raindrop"
+  },
+  "best": [
+   "wallabag",
+   "linkora",
+   "linkhub",
+   "deepr"
+  ],
+  "skip": [
+   "mybrain"
+  ]
+ },
+ {
+  "job": "Manga and comics",
+  "instead": "WEBTOON",
+  "genres": [
+   "COMICS",
+   "BOOKS_AND_REFERENCE",
+   "ENTERTAINMENT"
+  ],
+  "apps": "manga (reader|app)|comics?\\b.{0,20}reader",
+  "play": "\\bmanga\\b|\\bcomics?\\b|webtoon|manhwa",
+  "known": {
+   "com.naver.linewebtoon": "WEBTOON",
+   "jp.co.shueisha.mangaplus": "MANGA Plus",
+   "com.tapastic": "Tapas"
+  },
+  "best": [
+   "mihon",
+   "komikku",
+   "tachiyomisy",
+   "neko",
+   "kahon"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Web novels",
+  "instead": "Wattpad",
+  "genres": [],
+  "apps": "\\bnovels?\\b",
+  "play": "\\b(web|light)? ?novels?\\b|\\bstories\\b.{0,30}\\bread",
+  "known": {
+   "wp.wattpad": "Wattpad",
+   "com.qidian.Int.reader": "WebNovel"
+  },
+  "best": [
+   "lnreader",
+   "quicknovel",
+   "lightnovelreader"
+  ],
+  "skip": [
+   "zangetsu"
+  ]
+ },
+ {
+  "job": "Anime",
+  "instead": "Crunchyroll",
+  "genres": [
+   "ENTERTAINMENT",
+   "VIDEO_PLAYERS"
+  ],
+  "apps": "anime (watcher|collection)|watch anime|\\banime,|anime (client|player|streaming|app)\\b|\\banime\\b[^.]{0,30}\\b(streaming )?app\\b",
+  "play": "\\banime\\b",
+  "known": {
+   "com.crunchyroll.crunchyroid": "Crunchyroll"
+  },
+  "best": [
+   "zangetsu",
+   "anikku",
+   "kazumi",
+   "animity"
+  ],
+  "skip": [],
+  "plan": "crunchyroll"
+ },
+ {
+  "job": "Movies and series",
+  "instead": "Netflix",
+  "genres": [
+   "ENTERTAINMENT",
+   "VIDEO_PLAYERS"
+  ],
+  "apps": "(stream|watch)\\w*.*(movies|media|tv shows|series)|(movies|tv shows|series).*(stream|watch)|\\bstremio\\b|media manager for debrid|\\bstreaming site\\b|stream\\w*\\b[^.]{0,60}debrid|\\bnuvio\\b",
+  "play": "\\b(movies|web series|tv shows)\\b.{0,60}(watch|stream)|(watch|stream).{0,60}\\b(movies|web series|tv shows)\\b",
+  "known": {
+   "com.netflix.mediaclient": "Netflix",
+   "com.amazon.avod.thirdpartyclient": "Prime Video",
+   "in.startv.hotstar": "JioHotstar",
+   "com.graymatrix.did": "ZEE5",
+   "com.sonyliv": "SonyLIV",
+   "com.disney.disneyplus": "Disney+",
+   "com.tubitv": "Tubi",
+   "tv.pluto.android": "Pluto TV",
+   "com.plexapp.android": "Plex",
+   "com.stremio.one": "Stremio"
+  },
+  "best": [
+   "cloudstream",
+   "nuvio",
+   "watchwave",
+   "jellyfin-android",
+   "findroid"
+  ],
+  "skip": [
+   "zangetsu"
+  ],
+  "partly": [
+   "findroid",
+   "jellyfin-android",
+   "kodi"
+  ],
+  "plan": "netflix"
+ },
+ {
+  "job": "Show and movie tracker",
+  "instead": "Trakt",
+  "genres": [],
+  "apps": "tv shows?.{0,30}track|track.{0,40}(tv shows|movies)|anilist client",
+  "play": "track.{0,40}(tv shows|movies|series|films)|(tv shows?|movies).{0,20}track",
+  "known": {
+   "tv.trakt.trakt": "Trakt",
+   "com.tozelabs.tvshowtime": "TV Time",
+   "com.letterboxd.letterboxd": "Letterboxd",
+   "com.imdb.mobile": "IMDb",
+   "com.michaldrabik.showly2": "Showly"
+  },
+  "best": [
+   "seriesguide",
+   "showly"
+  ],
+  "skip": [
+   "chill-list-tv-show-tracker",
+   "watchwave"
+  ],
+  "plan": "trakt"
+ },
+ {
+  "job": "Twitch",
+  "instead": "Twitch",
+  "genres": [],
+  "apps": "\\btwitch\\b",
+  "play": "\\btwitch\\b",
+  "known": {
+   "tv.twitch.android.app": "Twitch"
+  },
+  "best": [
+   "xtra",
+   "frosty",
+   "twire"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Short posts",
+  "instead": "X",
+  "genres": [],
+  "apps": "\\b(mastodon|fediverse|bluesky|misskey|nostr client|twitter)\\b",
+  "play": "\\b(mastodon|fediverse|microblog)\\b|what.s happening",
+  "known": {
+   "com.twitter.android": "X",
+   "com.instagram.barcelona": "Threads"
+  },
+  "best": [
+   "bluesky",
+   "mastodon",
+   "tusky",
+   "squawker",
+   "fedilab",
+   "flare"
+  ],
+  "skip": [
+   "bangumi",
+   "amber"
+  ]
+ },
+ {
+  "job": "Photo sharing",
+  "instead": "Instagram",
+  "genres": [],
+  "apps": "\\bpixelfed\\b|instagram, x",
+  "play": "photo sharing",
+  "known": {
+   "com.instagram.android": "Instagram",
+   "com.instagram.lite": "Instagram Lite"
+  },
+  "best": [
+   "pixelix",
+   "nora"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Facebook",
+  "instead": "Facebook",
+  "genres": [],
+  "apps": "\\bfacebook\\b",
+  "play": "\\bfacebook\\b",
+  "known": {
+   "com.facebook.katana": "Facebook",
+   "com.facebook.lite": "Facebook Lite"
+  },
+  "best": [
+   "slimsocial-for-facebook",
+   "nora"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Pixiv",
+  "instead": "pixiv",
+  "genres": [],
+  "apps": "\\bpixiv\\b",
+  "play": "\\bpixiv\\b",
+  "known": {
+   "jp.pxv.android": "pixiv"
+  },
+  "best": [
+   "pixez",
+   "pix-ezviewer",
+   "pipixiv"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Bilibili",
+  "instead": "bilibili",
+  "genres": [],
+  "apps": "\\bbilibili\\b",
+  "play": "\\bbilibili\\b",
+  "known": {
+   "tv.danmaku.bili": "bilibili"
+  },
+  "best": [
+   "bilimiao"
+  ],
+  "skip": [
+   "bvd"
+  ]
+ },
+ {
+  "job": "Telegram",
+  "instead": "Telegram",
+  "genres": [],
+  "apps": "\\btelegram (client|x|android|fork)|client of telegram|telegram android|fork of the o\\w+ telegram",
+  "play": "\\btelegram\\b",
+  "known": {
+   "org.telegram.messenger": "Telegram",
+   "org.telegram.plus": "Plus Messenger",
+   "org.telegram.messenger.web": "Telegram"
+  },
+  "best": [
+   "telegram-x",
+   "forkgram",
+   "mercurygram",
+   "nagram",
+   "nullgram"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Group and team chat",
+  "instead": "Discord",
+  "genres": [],
+  "apps": "\\bmatrix\\b|team chat|workplace messag|secure collaboration",
+  "play": "team (chat|communication|messag)|\\bcommunities\\b.{0,40}chat|chat.{0,40}\\bcommunities\\b|\\bgroup chat",
+  "known": {
+   "com.discord": "Discord",
+   "com.Slack": "Slack",
+   "com.microsoft.teams": "Microsoft Teams",
+   "com.google.android.apps.dynamite": "Google Chat"
+  },
+  "best": [
+   "element-x",
+   "fluffychat-matrix-messenger",
+   "mattermost-beta",
+   "zulip",
+   "schildichat-next",
+   "rocket-chat-reactnative"
+  ],
+  "skip": [
+   "mybrain"
+  ]
+ },
+ {
+  "job": "Video calls",
+  "instead": "Zoom",
+  "genres": [],
+  "apps": "video (call|conferenc)",
+  "play": "video (call|chat|conferenc|meeting)|online meeting",
+  "known": {
+   "us.zoom.videomeetings": "Zoom",
+   "com.google.android.apps.tachyon": "Google Meet",
+   "com.skype.raider": "Skype"
+  },
+  "best": [
+   "jitsi-meet",
+   "nextcloud-talk",
+   "meshenger"
+  ],
+  "skip": []
+ },
+ {
+  "job": "GitHub",
+  "instead": "GitHub",
+  "genres": [],
+  "apps": "github app|access to github",
+  "play": "\\bgithub\\b",
+  "known": {
+   "com.github.android": "GitHub"
+  },
+  "best": [
+   "octodroid",
+   "gsygithubappflutter"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Remote desktop",
+  "instead": "TeamViewer",
+  "genres": [],
+  "apps": "remote desktop|\\bvnc (client|viewer)",
+  "play": "remote (desktop|control|support).{0,40}|\\bvnc\\b",
+  "known": {
+   "com.teamviewer.teamviewer.market.mobile": "TeamViewer",
+   "com.anydesk.anydeskandroid": "AnyDesk",
+   "com.microsoft.rdc.androidx": "Windows App",
+   "com.google.chromeremotedesktop": "Chrome Remote Desktop"
+  },
+  "best": [
+   "rustdesk",
+   "ardp-free",
+   "afreerdp",
+   "avnc",
+   "multivnc"
+  ],
+  "skip": []
+ },
+ {
+  "job": "SSH and terminal",
+  "instead": "Termius",
+  "genres": [],
+  "apps": "\\bssh\\b.{0,40}client|terminal emulator",
+  "play": "\\bssh\\b|terminal emulator",
+  "known": {
+   "com.server.auditor.ssh.client": "Termius",
+   "com.sonelli.juicessh": "JuiceSSH"
+  },
+  "best": [
+   "connectbot",
+   "termux",
+   "haven",
+   "serverbox"
+  ],
+  "skip": [],
+  "partly": [
+   "termux",
+   "serverbox"
+  ],
+  "plan": "termius"
+ },
+ {
+  "job": "Phone as mouse and keyboard",
+  "instead": "Unified Remote",
+  "genres": [],
+  "apps": "(as|a) (a )?(keyboard and mouse|mouse & keyboard)",
+  "play": "(pc|computer|wireless|bluetooth).{0,30}(mouse|keyboard|remote)",
+  "known": {
+   "com.Relmtech.Remote": "Unified Remote",
+   "com.Relmtech.RemotePaid": "Unified Remote Full",
+   "io.appground.blek": "Bluetooth Keyboard & Mouse"
+  },
+  "best": [
+   "mousedroid",
+   "usb-hid-client"
+  ],
+  "skip": [],
+  "plan": "unified_remote"
+ },
+ {
+  "job": "Video downloader",
+  "instead": "Snaptube",
+  "genres": [],
+  "apps": "(video|media).{0,20}download|download(er|ing)? .{0,30}(videos?|media)|download media",
+  "play": "video download|download videos",
+  "known": {
+   "com.snaptube.premium": "Snaptube",
+   "com.nemo.vidmate": "VidMate",
+   "video.downloader.videodownloader": "Video Downloader"
+  },
+  "best": [
+   "seal",
+   "ytdlnis",
+   "songtube",
+   "maglev",
+   "superx-video-downloader"
+  ],
+  "skip": [
+   "lolisnatcher"
+  ]
+ },
+ {
+  "job": "Torrents",
+  "instead": "µTorrent",
+  "genres": [],
+  "apps": "\\btorrents?\\b.{0,20}(client|stream)|download torrent|stream torrent|pick a torrent",
+  "play": "\\b(bit)?torrents?\\b",
+  "known": {
+   "com.utorrent.client": "µTorrent",
+   "com.bittorrent.client": "BitTorrent",
+   "com.delphicoder.flud": "Flud"
+  },
+  "best": [
+   "libretorrent",
+   "pikatorrent",
+   "torrserve"
+  ],
+  "skip": [
+   "transdroid",
+   "qbitcontroller",
+   "tremotesf"
+  ]
+ },
+ {
+  "job": "Download manager",
+  "instead": "ADM",
+  "genres": [],
+  "apps": "download manager",
+  "play": "download(er)? manager|\\bdownload accelerator",
+  "known": {
+   "com.dv.adm": "ADM",
+   "idm.internet.download.manager": "1DM",
+   "idm.internet.download.manager.plus": "1DM+"
+  },
+  "best": [
+   "ab-download-manager",
+   "gopeed",
+   "aria2app"
+  ],
+  "skip": []
+ },
+ {
+  "job": "App and data backup",
+  "instead": "Swift Backup",
+  "genres": [],
+  "apps": "back ?up.{0,15}(your )?(apps|data)|device backup",
+  "play": "back ?up.{0,30}(apps?|data|sms)|(apps?|sms|contacts).{0,20}back ?up",
+  "known": {
+   "org.swiftapps.swiftbackup": "Swift Backup"
+  },
+  "best": [
+   "neo-backup",
+   "databackup",
+   "open-android-backup-companion",
+   "sms-import-export"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Phone cleaner",
+  "instead": "CCleaner",
+  "genres": [],
+  "apps": "\\bcleaner\\b|clean cache|keep.{0,10} (it )?clean",
+  "play": "\\bcleaner\\b|clean (junk|cache|storage)|junk",
+  "known": {
+   "com.piriform.ccleaner": "CCleaner",
+   "com.google.android.apps.nbu.files": "Files by Google",
+   "com.miui.cleanmaster": "Mi Cleaner",
+   "eu.darken.sdmse": "SD Maid SE",
+   "com.avast.android.cleaner": "Avast Cleanup"
+  },
+  "best": [
+   "sd-maid-se",
+   "ltecleanerfoss",
+   "cache-cleaner"
+  ],
+  "skip": [
+   "clean-your-tv",
+   "cleanmytv"
+  ]
+ },
+ {
+  "job": "App store",
+  "instead": "Google Play",
+  "genres": [],
+  "apps": "f-?droid client|\\bapp store\\b|client to google play|app updates",
+  "play": "\\bapp store\\b|apk download",
+  "known": {
+   "com.android.vending": "Google Play",
+   "com.apkpure.aegon": "APKPure",
+   "cm.aptoide.pt": "Aptoide",
+   "com.sec.android.app.samsungapps": "Galaxy Store",
+   "com.aurora.store": "Aurora Store"
+  },
+  "best": [
+   "obtainium",
+   "f-droid",
+   "droid-ify",
+   "neo-store",
+   "aurora-store",
+   "accrescent"
+  ],
+  "skip": [
+   "handset-store"
+  ]
+ },
+ {
+  "job": "Wallpapers",
+  "instead": "Zedge",
+  "genres": [],
+  "apps": "\\bwallpapers?\\b",
+  "play": "\\bwallpapers?\\b",
+  "known": {
+   "net.zedge.android": "ZEDGE",
+   "com.backdrops.wallpapers": "Backdrops",
+   "com.wallpaperscraft.wallpaper": "Wallcraft",
+   "com.lumina.wallpapers": "Lumina",
+   "com.shanga.walli": "Walli"
+  },
+  "best": [
+   "paperize",
+   "wall-you",
+   "peristyle",
+   "muzei",
+   "atmo-engine"
+  ],
+  "skip": [
+   "adaptive-theme"
+  ]
+ },
+ {
+  "job": "Icon packs",
+  "instead": "",
+  "genres": [],
+  "apps": "icon pack|brand icons",
+  "play": "icon pack",
+  "known": {},
+  "best": [
+   "arcticons",
+   "lawnicons",
+   "delta-icon-pack"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Compass",
+  "instead": "",
+  "genres": [],
+  "apps": "\\bcompass\\b",
+  "play": "\\bcompass\\b",
+  "known": {},
+  "best": [
+   "compass",
+   "mbcompass"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Flashlight",
+  "instead": "",
+  "genres": [],
+  "apps": "\\bflashlight\\b",
+  "play": "\\bflash ?light\\b|\\btorch\\b",
+  "known": {},
+  "best": [
+   "flashdim"
+  ],
+  "skip": [
+   "zfdang-android-touch-helper"
+  ]
+ },
+ {
+  "job": "Metronome",
+  "instead": "",
+  "genres": [],
+  "apps": "\\bmetronome\\b",
+  "play": "\\bmetronome\\b",
+  "known": {},
+  "best": [
+   "tack"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Instrument tuner",
+  "instead": "GuitarTuna",
+  "genres": [],
+  "apps": "^tuner\\b|\\btuner app",
+  "play": "\\btuner\\b|\\btuning\\b",
+  "known": {
+   "com.ovelin.guitartuna": "GuitarTuna"
+  },
+  "best": [
+   "tuner"
+  ],
+  "skip": [
+   "fauxx"
+  ]
+ },
+ {
+  "job": "Level and ruler",
+  "instead": "",
+  "genres": [],
+  "apps": "spirit level|\\bruler\\b",
+  "play": "spirit level|bubble level|\\bruler\\b",
+  "known": {},
+  "best": [
+   "bubble"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Star map",
+  "instead": "Stellarium",
+  "genres": [],
+  "apps": "window on the|night sky|star map",
+  "play": "\\b(star|sky) (map|chart|guide)|stargaz|constellation|planetarium",
+  "known": {
+   "com.noctuasoftware.stellarium_free": "Stellarium",
+   "com.vitotechnology.StarWalk2Free": "Star Walk 2"
+  },
+  "best": [
+   "sky-map"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Network scanner",
+  "instead": "Fing",
+  "genres": [],
+  "apps": "network scanner|scan & diagnose|who's on my wi-?fi",
+  "play": "network scan|who.{0,10} on my wi-?fi|devices on (your|my) network",
+  "known": {
+   "com.overlook.android.fing": "Fing"
+  },
+  "best": [
+   "vernet",
+   "network-scanner",
+   "ning"
+  ],
+  "skip": [],
+  "plan": "fing"
+ },
+ {
+  "job": "Wi-Fi analyzer",
+  "instead": "",
+  "genres": [],
+  "apps": "optimize your wi-?fi",
+  "play": "wi-?fi analy",
+  "known": {},
+  "best": [
+   "wifianalyzer"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Battery health",
+  "instead": "AccuBattery",
+  "genres": [],
+  "apps": "battery (stats|power|health)|real[- ]time battery",
+  "play": "battery (health|monitor|guru|life|info|usage)",
+  "known": {
+   "com.digibites.accubattery": "AccuBattery",
+   "com.paget96.batteryguru": "Battery Guru"
+  },
+  "best": [
+   "plus-plus-battery",
+   "wattz"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Food scanner",
+  "instead": "Yuka",
+  "genres": [],
+  "apps": "food ingredients",
+  "play": "scan.{0,40}(food|cosmetic|product).{0,60}(health|ingredient|impact)|ingredient",
+  "known": {
+   "io.yuka.android": "Yuka"
+  },
+  "best": [
+   "openfoodfacts"
+  ],
+  "skip": [],
+  "plan": "yuka"
+ },
+ {
+  "job": "Calorie counter",
+  "instead": "MyFitnessPal",
+  "genres": [],
+  "apps": "calorie|nutrition tracker|track your calories",
+  "play": "\\bcalories?\\b|macros|nutrition track",
+  "known": {
+   "com.myfitnesspal.android": "MyFitnessPal",
+   "com.fatsecret.android": "FatSecret",
+   "com.healthifyme.basic": "HealthifyMe"
+  },
+  "best": [
+   "opennutritracker",
+   "waistline",
+   "food-you"
+  ],
+  "skip": [],
+  "plan": "myfitnesspal"
+ },
+ {
+  "job": "Step counter",
+  "instead": "",
+  "genres": [],
+  "apps": "pedometer|step count",
+  "play": "pedometer|step (counter|tracker)|count(s|ing)? (your )?steps",
+  "known": {
+   "pedometer.steptracker.calorieburner.stepcounter": "Step Tracker"
+  },
+  "best": [
+   "pedometer",
+   "stepsy"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Diary",
+  "instead": "Day One",
+  "genres": [],
+  "apps": "\\bdiary\\b|\\bjournals?\\b|mood",
+  "play": "\\bdiary\\b|\\bjournal(ing)?\\b|mood track",
+  "known": {
+   "com.dayoneapp.dayone": "Day One",
+   "net.daylio": "Daylio",
+   "com.journey.app": "Journey"
+  },
+  "best": [
+   "easy-diary",
+   "daily-you",
+   "moodiary",
+   "diary"
+  ],
+  "skip": [
+   "jtx-board-journals-notes-tasks",
+   "june"
+  ]
+ },
+ {
+  "job": "Calm and breathing",
+  "instead": "Calm",
+  "genres": [],
+  "apps": "breathing|ambient sounds|meditation",
+  "play": "meditat|\\bbreath(e|ing)\\b|sleep sounds|white noise",
+  "known": {
+   "com.calm.android": "Calm",
+   "com.getsomeheadspace.android": "Headspace",
+   "com.spotlightsix.zentimerlite2": "Insight Timer"
+  },
+  "best": [
+   "breathly",
+   "metiq"
+  ],
+  "skip": [],
+  "plan": "calm"
+ },
+ {
+  "job": "Medicine reminder",
+  "instead": "Medisafe",
+  "genres": [],
+  "apps": "medication|pill reminder",
+  "play": "\\bpills?\\b|medication|medicine",
+  "known": {
+   "com.medisafe.android.client": "Medisafe",
+   "eu.smartpatient.mytherapy": "MyTherapy"
+  },
+  "best": [
+   "medtimer"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Screen time and app blocker",
+  "instead": "AppBlock",
+  "genres": [],
+  "apps": "(app|website) blocker|doomscroll|digital wellbeing|limits? .{0,20}apps",
+  "play": "app block|screen time|block (distracting )?(apps|sites)|digital (wellbeing|detox)",
+  "known": {
+   "cz.mobilesoft.appblock": "AppBlock",
+   "com.burockgames.timeclocker": "StayFree",
+   "com.google.android.apps.wellbeing": "Digital Wellbeing"
+  },
+  "best": [
+   "curbox",
+   "reef",
+   "detoxdroid",
+   "zenith"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Shopping list",
+  "instead": "Bring!",
+  "genres": [],
+  "apps": "grocery|shopping list",
+  "play": "(grocery|shopping) list",
+  "known": {
+   "ch.publisheria.bring": "Bring!"
+  },
+  "best": [
+   "kitchenowl",
+   "grocy"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Loyalty cards",
+  "instead": "Stocard",
+  "genres": [],
+  "apps": "loyalty",
+  "play": "loyalty|reward cards",
+  "known": {
+   "de.stocard.stocard": "Stocard"
+  },
+  "best": [
+   "catima"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Crypto wallet",
+  "instead": "Trust Wallet",
+  "genres": [
+   "FINANCE"
+  ],
+  "apps": "(bitcoin|crypto|blockchain).{0,30}wallet|wallet.{0,30}(bitcoin|crypto|blockchain)",
+  "play": "(bitcoin|crypto|web3).{0,40}wallet|wallet.{0,40}(bitcoin|crypto|web3)",
+  "known": {
+   "com.wallet.crypto.trustapp": "Trust Wallet",
+   "io.metamask": "MetaMask",
+   "org.toshi": "Base",
+   "exodusmovement.exodus": "Exodus"
+  },
+  "best": [
+   "bluewallet-bitcoin-wallet",
+   "unstoppable-crypto-wallet",
+   "cake-wallet",
+   "gem-wallet",
+   "electrum-bitcoin-wallet"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Time tracking",
+  "instead": "Toggl Track",
+  "genres": [],
+  "apps": "time tracker",
+  "play": "time track|timesheet|hours tracker",
+  "known": {
+   "com.toggl.giskard": "Toggl Track",
+   "me.clockify.android": "Clockify"
+  },
+  "best": [
+   "simple-time-tracker"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Drawing and painting",
+  "instead": "ibisPaint X",
+  "genres": [],
+  "apps": "\\b(drawing|painting) (app|program)|advanced paint",
+  "play": "\\b(draw|drawing|paint|painting|sketch)\\b",
+  "known": {
+   "jp.ne.ibis.ibispaintx.app": "ibisPaint X",
+   "com.adsk.sketchbook": "Sketchbook",
+   "com.medibang.android.paint.tablet": "MediBang Paint",
+   "com.brakefield.painter": "Infinite Painter"
+  },
+  "best": [
+   "fossify-paint-beta",
+   "pocket-paint",
+   "drawpile",
+   "procraft"
+  ],
+  "skip": [],
+  "plan": "ibispaint"
+ },
+ {
+  "job": "Handwritten notes",
+  "instead": "Samsung Notes",
+  "genres": [],
+  "apps": "handwrit",
+  "play": "handwrit|stylus|note.?taking.{0,40}\\bpen\\b",
+  "known": {
+   "com.samsung.android.app.notes": "Samsung Notes",
+   "com.goodnotes.android.app": "Goodnotes",
+   "com.steadfastinnovation.android.projectpapyrus": "Squid"
+  },
+  "best": [
+   "saber",
+   "xnotes"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Code and text editor",
+  "instead": "QuickEdit",
+  "genres": [],
+  "apps": "\\b(text|code)(/code)? ?editor|text/code",
+  "play": "(code|text) editor|\\bide\\b",
+  "known": {
+   "com.rhmsoft.edit": "QuickEdit",
+   "com.foxdebug.acodefree": "Acode"
+  },
+  "best": [
+   "acode",
+   "xed-editor",
+   "editor",
+   "markdown-editor"
+  ],
+  "skip": [
+   "antigem"
+  ]
+ },
+ {
+  "job": "Zip and archives",
+  "instead": "RAR",
+  "genres": [],
+  "apps": "\\barchive formats|\\bunzip|\\bzip\\b",
+  "play": "\\b(zip|unzip|rar|7z|archiver?)\\b",
+  "known": {
+   "com.rarlab.rar": "RAR",
+   "ru.zdevs.zarchiver.pro": "ZArchiver Pro",
+   "com.winzip.android": "WinZip"
+  },
+  "best": [
+   "zipxtract"
+  ],
+  "skip": [
+   "gander"
+  ]
+ },
+ {
+  "job": "Equalizer",
+  "instead": "Wavelet",
+  "genres": [],
+  "apps": "\\beq\\b|\\bequali[sz]er\\b",
+  "play": "\\bequali[sz]er\\b|bass boost|volume boost",
+  "known": {
+   "com.pittvandewitt.wavelet": "Wavelet"
+  },
+  "best": [
+   "equalizer314"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Public transport",
+  "instead": "Citymapper",
+  "genres": [
+   "MAPS_AND_NAVIGATION",
+   "TRAVEL_AND_LOCAL"
+  ],
+  "apps": "public transport",
+  "play": "public trans(it|port)|\\bbus(es)?\\b|\\bmetro\\b|\\btrain times",
+  "known": {
+   "com.citymapper.app.release": "Citymapper",
+   "com.tranzmate": "Moovit"
+  },
+  "best": [
+   "transportr"
+  ],
+  "skip": [
+   "metrodroid"
+  ],
+  "plan": "citymapper"
+ },
+ {
+  "job": "Hiking maps",
+  "instead": "Komoot",
+  "genres": [],
+  "apps": "wilderness|\\bhik(e|ing)\\b",
+  "play": "\\bhik(e|es|ing)\\b|\\btrails?\\b",
+  "known": {
+   "de.komoot.android": "Komoot",
+   "com.alltrails.alltrails": "AllTrails"
+  },
+  "best": [
+   "trail-sense"
+  ],
+  "skip": [],
+  "partly": [
+   "trail-sense"
+  ]
+ },
+ {
+  "job": "Location sharing",
+  "instead": "Life360",
+  "genres": [],
+  "apps": "location sharing|location companion|gps tracker",
+  "play": "location shar|family locator|share (your |my )?location|find my (family|friends)",
+  "known": {
+   "com.life360.android.safetymapd": "Life360",
+   "com.glympse.android.glympse": "Glympse"
+  },
+  "best": [
+   "grid",
+   "hauk",
+   "owntracks",
+   "colota"
+  ],
+  "skip": [
+   "mbcompass"
+  ]
+ },
+ {
+  "job": "Smart home",
+  "instead": "Google Home",
+  "genres": [],
+  "apps": "home assistant|home automation|open source home",
+  "play": "smart home|home automation",
+  "known": {
+   "com.google.android.apps.chromecast.app": "Google Home",
+   "com.tuya.smart": "Tuya Smart",
+   "com.samsung.android.oneconnect": "SmartThings",
+   "com.xiaomi.smarthome": "Xiaomi Home"
+  },
+  "best": [
+   "home-assistant",
+   "openhab"
+  ],
+  "skip": [
+   "homedroid",
+   "kiosk-satellite"
+  ]
+ },
+ {
+  "job": "Smart watch and band",
+  "instead": "Zepp",
+  "genres": [],
+  "apps": "smart watch|smartwatch",
+  "play": "smart ?(watch|band)|\\bwearables?\\b",
+  "known": {
+   "com.huami.watch.hmwatchmanager": "Zepp",
+   "com.xiaomi.wearable": "Mi Fitness",
+   "com.xiaomi.hm.health": "Zepp Life",
+   "com.samsung.android.app.watchmanager": "Galaxy Wearable"
+  },
+  "best": [
+   "gadgetbridge"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Bible",
+  "instead": "YouVersion Bible",
+  "genres": [],
+  "apps": "\\bbibles?\\b",
+  "play": "\\bbible\\b",
+  "known": {
+   "com.sirma.mobile.bible.android": "YouVersion Bible"
+  },
+  "best": [
+   "andbible"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Quran",
+  "instead": "Quranify",
+  "genres": [],
+  "apps": "\\bqur.?an\\b",
+  "play": "\\bqur.?an\\b",
+  "known": {
+   "com.mchutov.Quranify": "Quranify",
+   "com.athan": "Athan",
+   "com.bitsmedia.android.muslimpro": "Muslim Pro"
+  },
+  "best": [
+   "quran",
+   "quranapp"
+  ],
+  "skip": [],
+  "plan": "quranify"
+ },
+ {
+  "job": "Voice typing",
+  "instead": "",
+  "genres": [],
+  "apps": "voice recognition|speech recognition",
+  "play": "voice typing|speech to text|dictation",
+  "known": {},
+  "best": [
+   "whisper",
+   "whisper-woheller69",
+   "sherpa-ncnn"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Text to speech",
+  "instead": "Speechify",
+  "genres": [],
+  "apps": "text-to-speech|\\btts engine",
+  "play": "text[- ]to[- ]speech|read(s)? (text )?aloud",
+  "known": {
+   "com.cliffweitzman.speechify2": "Speechify",
+   "com.google.android.tts": "Google Speech Services"
+  },
+  "best": [
+   "sherpatts",
+   "rhvoice"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Bird sounds",
+  "instead": "Merlin Bird ID",
+  "genres": [],
+  "apps": "\\bbirds?\\b.{0,20}sound",
+  "play": "\\bbirds?\\b.{0,30}(id|identif|sound|song)|identif.{0,20}birds?",
+  "known": {
+   "com.labs.merlinbirdid.app": "Merlin Bird ID"
+  },
+  "best": [
+   "whobird"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Plant care",
+  "instead": "Planta",
+  "genres": [],
+  "apps": "gardening",
+  "play": "\\bplants?\\b.{0,30}(care|water|identif)|gardening",
+  "known": {
+   "com.stromming.planta": "Planta"
+  },
+  "best": [
+   "plant-it"
+  ],
+  "skip": []
+ },
+ {
+  "job": "PDF tools",
+  "instead": "iLovePDF",
+  "genres": [],
+  "apps": "pdf (utility|and image toolkit)|sign and edit pdf",
+  "play": "(merge|split|compress|edit|convert).{0,30}\\bpdf|\\bpdf\\b.{0,30}(merge|split|compress|editor|converter)",
+  "known": {
+   "com.ilovepdf.www": "iLovePDF",
+   "com.smallpdf.app.android": "Smallpdf"
+  },
+  "best": [
+   "pdfcraft",
+   "pdf-toolkit",
+   "paperknife",
+   "paperknife-potatameister"
+  ],
+  "skip": [],
+  "plan": "ilovepdf"
+ },
+ {
+  "job": "Antivirus",
+  "instead": "Avast",
+  "genres": [],
+  "apps": "malware scanner",
+  "play": "antivirus|virus (clean|scan|remov)|malware",
+  "known": {
+   "com.avast.android.mobilesecurity": "Avast",
+   "com.antivirus": "AVG",
+   "com.symantec.mobilesecurity": "Norton 360"
+  },
+  "best": [
+   "hypatia"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Text from pictures",
+  "instead": "",
+  "genres": [],
+  "apps": "^ocr\\b|\\bocr based",
+  "play": "\\bocr\\b|image to text|text scanner",
+  "known": {},
+  "best": [
+   "ocr"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Compress photos and videos",
+  "instead": "",
+  "genres": [],
+  "apps": "compress(or)?\\b.{0,30}(image|video|photo)|lightning fast.{0,60}compress",
+  "play": "compress(or)?\\b.{0,30}(photo|video|image|picture)|(photo|video|image|picture).{0,20}compress",
+  "known": {},
+  "best": [
+   "compressor",
+   "ffshare"
+  ],
+  "skip": []
+ },
+ {
+  "job": "TV remote",
+  "instead": "",
+  "genres": [],
+  "apps": "control tvs|tv remote|universal remote",
+  "play": "(tv|universal) remote|remote (control )?for .{0,20}tv",
+  "known": {
+   "tech.simha.androidtvremote": "Remote for Android TV"
+  },
+  "best": [
+   "ir-blaster-remote"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Reading log",
+  "instead": "Goodreads",
+  "genres": [],
+  "apps": "books? tracker",
+  "play": "(book|reading) (track|log)|track.{0,20}books|\\bbook reviews",
+  "known": {
+   "com.goodreads": "Goodreads"
+  },
+  "best": [
+   "openreads"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Flight tracker",
+  "instead": "Flightradar24",
+  "genres": [],
+  "apps": "live flights|flight track",
+  "play": "flight (track|radar|status)|live flights",
+  "known": {
+   "com.flightradar24free": "Flightradar24"
+  },
+  "best": [
+   "airplanes-live-flight-tracker"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Geocaching",
+  "instead": "Geocaching",
+  "genres": [],
+  "apps": "geocaching",
+  "play": "geocach",
+  "known": {
+   "com.groundspeak.geocaching.intro": "Geocaching"
+  },
+  "best": [
+   "c-geo"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Game emulators",
+  "instead": "",
+  "genres": [],
+  "apps": "\\bemulators?\\b",
+  "play": "\\bemulator\\b",
+  "known": {
+   "com.fastemulator.gba": "My Boy!"
+  },
+  "best": [
+   "lemuroid",
+   "retroarch",
+   "ppsspp",
+   "dolphin-emulator",
+   "melonds-android"
+  ],
+  "skip": [
+   "termux",
+   "connectbot",
+   "vectras-vm-android",
+   "j2me-loader",
+   "anlinux",
+   "tiny-container",
+   "droidvm",
+   "ruffle",
+   "pebrel",
+   "eglantine",
+   "smart-card-emulator"
+  ]
+ },
+ {
+  "job": "Chess",
+  "instead": "Chess.com",
+  "genres": [
+   "GAME_BOARD",
+   "GAME_STRATEGY",
+   "GAME_PUZZLE"
+  ],
+  "apps": "\\bchess (platform|program)",
+  "play": "\\bchess\\b",
+  "known": {
+   "com.chess": "Chess.com"
+  },
+  "best": [
+   "lichess",
+   "chess"
+  ],
+  "skip": [],
+  "plan": "chess"
+ },
+ {
+  "job": "Solitaire",
+  "instead": "Solitaire",
+  "genres": [
+   "GAME_CARD"
+  ],
+  "apps": "\\bsolitaire\\b",
+  "play": "solitaire|\\bpatience\\b|spider|klondike|freecell",
+  "known": {
+   "com.mobilityware.solitaire": "Solitaire"
+  },
+  "best": [
+   "pysolfc",
+   "chogan"
+  ],
+  "skip": []
+ },
+ {
+  "job": "2048",
+  "instead": "",
+  "genres": [
+   "GAME_PUZZLE",
+   "GAME_CASUAL"
+  ],
+  "apps": "\\b2048\\b",
+  "play": "\\b2048\\b",
+  "known": {},
+  "best": [
+   "2048-open-fun-game"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Sudoku and logic puzzles",
+  "instead": "Sudoku.com",
+  "genres": [
+   "GAME_PUZZLE",
+   "GAME_BOARD",
+   "GAME_CASUAL",
+   "GAME_EDUCATIONAL"
+  ],
+  "apps": "logic games|minimalist brain games|\\bsudoku\\b",
+  "play": "sudoku|nonogram|minesweeper|logic (game|puzzle)|brain (game|train|test)",
+  "known": {
+   "com.easybrain.sudoku.android": "Sudoku.com",
+   "easy.sudoku.puzzle.solver.free": "Sudoku"
+  },
+  "best": [
+   "simon-tatham-s-puzzles",
+   "puzzle-games",
+   "chogan",
+   "braincup"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Block building games",
+  "instead": "Minecraft",
+  "genres": [
+   "GAME_ARCADE",
+   "GAME_ADVENTURE",
+   "GAME_SIMULATION",
+   "GAME_ROLE_PLAYING",
+   "GAME_ACTION"
+  ],
+  "apps": "voxel-based",
+  "play": "block (world|craft|build)|crafting and building|\\bvoxel\\b|minecraft",
+  "known": {
+   "com.mojang.minecraftpe": "Minecraft"
+  },
+  "best": [
+   "luanti",
+   "freeminer"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Kart racing",
+  "instead": "Mario Kart Tour",
+  "genres": [
+   "GAME_RACING"
+  ],
+  "apps": "arcade racer|racing game",
+  "play": "\\bkarts?\\b|cartoon rac",
+  "known": {
+   "com.nintendo.zaka": "Mario Kart Tour"
+  },
+  "best": [
+   "supertuxkart",
+   "pixel-wheels"
+  ],
+  "skip": []
+ },
+ {
+  "job": "Civilization games",
+  "instead": "Civilization VI",
+  "genres": [
+   "GAME_STRATEGY"
+  ],
+  "apps": "civilization",
+  "play": "civili[sz]ation|\\b4x\\b",
+  "known": {
+   "com.aspyr.civvi": "Civilization VI"
+  },
+  "best": [
+   "unciv"
+  ],
+  "skip": []
+ }
+]

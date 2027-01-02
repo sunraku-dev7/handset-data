@@ -1,0 +1,197 @@
+{
+  "com.google.android.youtube": {
+    "count": 1,
+    "version": "20.25.35",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/618852/"
+  },
+  "com.google.android.apps.youtube.music": {
+    "count": 1,
+    "version": "9.35.54",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/search/com.google.android.apps.youtube.music/"
+  },
+  "com.spotify.music": {
+    "count": 4,
+    "version": "9.1.76.2055",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/com.spotify.music/latest/"
+  },
+  "com.soundcloud.android": {
+    "count": 4,
+    "version": "2026.12.04",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/com.soundcloud.android/latest/"
+  },
+  "com.audible.application": {
+    "count": 3,
+    "version": "recent",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/com.audible.application/latest/"
+  },
+  "com.netflix.mediaclient": {
+    "count": 1,
+    "version": "9.87.1",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/com.netflix.mediaclient/latest/"
+  },
+  "com.amazon.avod.thirdpartyclient": {
+    "count": 3,
+    "version": "3.0.461.1247",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/com.amazon.avod.thirdpartyclient/latest/"
+  },
+  "in.startv.hotstar": {
+    "count": 6,
+    "version": "26.05.25.1",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/search/in.startv.hotstar/"
+  },
+  "com.instagram.android": {
+    "count": 4,
+    "version": "454.0.0.54.77",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/com.instagram.android/latest/"
+  },
+  "com.facebook.katana": {
+    "count": 0,
+    "version": "recent",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/com.facebook.katana/latest/"
+  },
+  "com.facebook.orca": {
+    "count": 5,
+    "version": "recent",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/search/com.facebook.orca/"
+  },
+  "com.zhiliaoapp.musically": {
+    "count": 7,
+    "version": "36.5.4",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/500248/"
+  },
+  "com.twitter.android": {
+    "count": 1,
+    "version": "9.78.0",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/com.twitter.android/latest/"
+  },
+  "com.discord": {
+    "count": 3,
+    "version": "359.20",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/com.discord/latest/"
+  },
+  "com.reddit.frontpage": {
+    "count": 3,
+    "version": "2026.44.0",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/com.reddit.frontpage/latest/"
+  },
+  "com.duolingo": {
+    "count": 31,
+    "version": "6.92.5",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/com.duolingo/latest/"
+  },
+  "com.intsig.camscanner": {
+    "count": 14,
+    "version": "7.25.0",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/com.intsig.camscanner/latest/"
+  },
+  "com.adobe.scan.android": {
+    "count": 2,
+    "version": "recent",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/com.adobe.scan.android/latest/"
+  },
+  "com.adobe.lrmobile": {
+    "count": 1,
+    "version": "12.0.11",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/com.adobe.lrmobile/latest/"
+  },
+  "com.picsart.studio": {
+    "count": 6,
+    "version": "31.2.6",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/com.picsart.studio/latest/"
+  },
+  "com.lemon.lvoverseas": {
+    "count": 13,
+    "version": "recent",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/com.lemon.lvoverseas/latest/"
+  },
+  "com.canva.editor": {
+    "count": 2,
+    "version": "recent",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/com.canva.editor/latest/"
+  },
+  "com.openai.chatgpt": {
+    "count": 1,
+    "version": "recent",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/com.openai.chatgpt/latest/"
+  },
+  "com.todoist": {
+    "count": 1,
+    "version": "recent",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/com.todoist/latest/"
+  },
+  "com.google.android.apps.photos": {
+    "count": 1,
+    "version": "7.76.0",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/com.google.android.apps.photos/latest/"
+  },
+  "com.google.android.apps.maps": {
+    "count": 1,
+    "version": "11.111.0201",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/search/com.google.android.apps.maps/"
+  },
+  "com.android.chrome": {
+    "count": 0,
+    "version": "148.0.7778.168",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/com.android.chrome/latest/"
+  },
+  "com.google.android.gm": {
+    "count": 0,
+    "version": "2025.01.05",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/552741/"
+  },
+  "com.microsoft.emmx": {
+    "count": 5,
+    "version": "143.0.3650.139",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/search/com.microsoft.emmx/"
+  },
+  "com.truecaller": {
+    "count": 30,
+    "version": "26.41.5",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/search/com.truecaller/"
+  },
+  "com.whatsapp": {
+    "count": 0,
+    "version": "2.26.12.72",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/com.whatsapp/latest/"
+  },
+  "org.telegram.messenger": {
+    "count": 0,
+    "version": "11.13.2",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/621310/"
+  },
+  "com.teslacoilsw.launcher": {
+    "count": 8,
+    "version": "8.4.3",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/com.teslacoilsw.launcher/latest/"
+  },
+  "com.ticktick.task": {
+    "count": 8,
+    "version": "7.3.2.0",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/501248/"
+  },
+  "com.strava": {
+    "count": 6,
+    "version": "401.7",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/search/com.strava/"
+  },
+  "com.adguard.android": {
+    "count": 0,
+    "version": "recent",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/com.adguard.android/latest/"
+  },
+  "com.windscribe.vpn": {
+    "count": 0,
+    "version": "recent",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/com.windscribe.vpn/latest/"
+  },
+  "com.bambuna.podcastaddict": {
+    "count": 0,
+    "version": "recent",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/com.bambuna.podcastaddict/latest/"
+  },
+  "com.hevy": {
+    "count": 0,
+    "version": "recent",
+    "source": "https://reports.exodus-privacy.eu.org/en/reports/com.hevy/latest/"
+  }
+}

@@ -1,0 +1,3013 @@
+{
+ "app.ninjavpn.android": {
+  "name": "Ninja VPN",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹99 - ₹499",
+   "USD": "$2.49 - $9.99"
+  },
+  "ads": true
+ },
+ "app.symfonik.music.player": {
+  "name": "Symfonium",
+  "genre": "MUSIC_AND_AUDIO",
+  "sells": {
+   "INR": "₹100 - ₹1,650",
+   "USD": "$0.99 - $14.99"
+  }
+ },
+ "au.com.shiftyjelly.pocketcasts": {
+  "name": "Pocket Casts",
+  "genre": "NEWS_AND_MAGAZINES",
+  "sells": {
+   "INR": "₹390 - ₹9,700",
+   "USD": "$3.99 - $99.99"
+  },
+  "shares": true
+ },
+ "bitpit.launcher": {
+  "name": "Niagara Launcher",
+  "genre": "PERSONALIZATION",
+  "sells": {
+   "INR": "₹15 - ₹420",
+   "USD": "$0.99 - $69.99"
+  },
+  "shares": true
+ },
+ "cc.forestapp": {
+  "name": "Forest",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹90 - ₹2,499",
+   "USD": "$0.99 - $59.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "ch.protonmail.android": {
+  "name": "Proton Mail",
+  "genre": "COMMUNICATION",
+  "sells": {
+   "INR": "₹99 - ₹8,388",
+   "USD": "$4.99 - $119.88"
+  }
+ },
+ "ch.protonvpn.android": {
+  "name": "Proton VPN",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹699 - ₹8,388",
+   "USD": "$9.99 - $119.88"
+  }
+ },
+ "ch.publisheria.bring": {
+  "name": "Bring!",
+  "genre": "SHOPPING",
+  "sells": {
+   "INR": "₹85 - ₹890",
+   "USD": "$0.99 - $8.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "cm.aptoide.pt": {
+  "name": "Aptoide"
+ },
+ "cn.ommiao.iconpacker": {
+  "name": "Icon Packer",
+  "genre": "PERSONALIZATION",
+  "sells": {
+   "INR": "₹20 - ₹150",
+   "USD": "$0.25 - $1.49"
+  }
+ },
+ "cn.wps.moffice_eng": {
+  "name": "WPS Office",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹5 - ₹28,900",
+   "USD": "$0.05 - $264.99"
+  },
+  "ads": true
+ },
+ "cn.xender": {
+  "name": "Xender",
+  "genre": "TOOLS",
+  "ads": true
+ },
+ "com.JindoBlu.OfflineGames": {
+  "name": "Offline Games",
+  "genre": "GAME_CASUAL",
+  "sells": {
+   "INR": "₹220 - ₹1,100",
+   "USD": "$1.99 - $10.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.Relmtech.Remote": {
+  "name": "Unified Remote",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹49 - ₹180",
+   "USD": "$1.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.Relmtech.RemotePaid": {
+  "name": "Unified Remote Full",
+  "genre": "TOOLS"
+ },
+ "com.Slack": {
+  "name": "Slack",
+  "genre": "BUSINESS",
+  "shares": true
+ },
+ "com.UCMobile.intl": {
+  "name": "UC Browser",
+  "genre": "COMMUNICATION",
+  "sells": {
+   "USD": "$0.10 - $99.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.accuweather.android": {
+  "name": "AccuWeather",
+  "genre": "WEATHER",
+  "sells": {
+   "INR": "₹39 - ₹9,100",
+   "USD": "$0.99 - $79.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.adguard.android": {
+  "name": "AdGuard"
+ },
+ "com.adobe.lrmobile": {
+  "name": "Lightroom",
+  "genre": "PHOTOGRAPHY",
+  "sells": {
+   "INR": "₹55 - ₹54,700",
+   "USD": "$0.49 - $499.99"
+  }
+ },
+ "com.adobe.reader": {
+  "name": "Adobe Acrobat",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹99 - ₹30,900",
+   "USD": "$0.99 - $299.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.adobe.scan.android": {
+  "name": "Adobe Scan",
+  "genre": "BUSINESS",
+  "sells": {
+   "INR": "₹200 - ₹7,100",
+   "USD": "$1.99 - $69.99"
+  },
+  "shares": true
+ },
+ "com.adsk.sketchbook": {
+  "name": "Sketchbook",
+  "genre": "ART_AND_DESIGN",
+  "sells": {
+   "INR": "₹100",
+   "USD": "$2.99"
+  }
+ },
+ "com.alibaba.aliexpresshd": {
+  "name": "AliExpress",
+  "genre": "SHOPPING",
+  "shares": true
+ },
+ "com.alltrails.alltrails": {
+  "name": "AllTrails",
+  "genre": "HEALTH_AND_FITNESS",
+  "sells": {
+   "INR": "₹60.06 - ₹2,500",
+   "USD": "$1 - $79.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.amazon.avod.thirdpartyclient": {
+  "name": "Prime Video",
+  "genre": "ENTERTAINMENT",
+  "sells": {
+   "INR": "₹5 - ₹9,700",
+   "USD": "$0.05 - $349.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.amazon.kindle": {
+  "name": "Kindle",
+  "genre": "BOOKS_AND_REFERENCE",
+  "sells": {
+   "INR": "₹170 - ₹990",
+   "USD": "$1.99 - $11.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.amazon.mShop.android.shopping": {
+  "name": "Amazon Shopping",
+  "genre": "SHOPPING",
+  "sells": {
+   "INR": "₹85 - ₹1,550",
+   "USD": "$0.99 - $149.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.amazon.mp3": {
+  "name": "Amazon Music",
+  "genre": "MUSIC_AND_AUDIO",
+  "sells": {
+   "INR": "₹199 - ₹2,999",
+   "USD": "$12.99 - $129"
+  },
+  "shares": true
+ },
+ "com.android.chrome": {
+  "name": "Chrome",
+  "genre": "COMMUNICATION",
+  "ads": true
+ },
+ "com.android.soundrecorder": {
+  "name": "Mi Recorder"
+ },
+ "com.android.vending": {
+  "name": "Google Play"
+ },
+ "com.androxus.touchthenotch": {
+  "name": "Action Notch",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹99 - ₹649",
+   "USD": "$1.99 - $23.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.anthropic.claude": {
+  "name": "Claude",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹1,999 - ₹77,000",
+   "USD": "$20 - $700"
+  },
+  "shares": true
+ },
+ "com.antivirus": {
+  "name": "AVG",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹35 - ₹5,399",
+   "USD": "$0.99 - $119.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.anydesk.anydeskandroid": {
+  "name": "AnyDesk",
+  "genre": "BUSINESS",
+  "shares": true
+ },
+ "com.anydo": {
+  "name": "Any.do",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹51 - ₹14,400",
+   "USD": "$0.99 - $598.80"
+  }
+ },
+ "com.apkpure.aegon": {
+  "name": "APKPure"
+ },
+ "com.apple.android.music": {
+  "name": "Apple Music",
+  "genre": "MUSIC_AND_AUDIO",
+  "sells": {
+   "INR": "₹9 - ₹19,700",
+   "USD": "$5.99 - $199.99"
+  }
+ },
+ "com.arlosoft.macrodroid": {
+  "name": "MacroDroid",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹75 - ₹600",
+   "USD": "$1.49 - $10"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.aspiro.tidal": {
+  "name": "Tidal",
+  "genre": "MUSIC_AND_AUDIO",
+  "sells": {
+   "INR": "₹50 - ₹2,450",
+   "USD": "$0.99 - $35.50"
+  }
+ },
+ "com.aspyr.civvi": {
+  "name": "Civilization VI",
+  "genre": "GAME_STRATEGY",
+  "sells": {
+   "INR": "₹170 - ₹3,900",
+   "USD": "$1.99 - $39.99"
+  },
+  "shares": true
+ },
+ "com.athan": {
+  "name": "Athan",
+  "genre": "LIFESTYLE",
+  "sells": {
+   "USD": "$0.99 - $9.99"
+  },
+  "ads": true
+ },
+ "com.audible.application": {
+  "name": "Audible",
+  "genre": "BOOKS_AND_REFERENCE",
+  "sells": {
+   "INR": "₹20 - ₹27,400",
+   "USD": "$0.49 - $279.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.aurora.store": {
+  "name": "Aurora Store"
+ },
+ "com.authy.authy": {
+  "name": "Authy",
+  "genre": "TOOLS",
+  "shares": true
+ },
+ "com.avast.android.cleaner": {
+  "name": "Avast Cleanup",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹33 - ₹4,100",
+   "USD": "$0.99 - $59.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.avast.android.mobilesecurity": {
+  "name": "Avast",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹35 - ₹5,800",
+   "USD": "$0.99 - $139.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.azure.authenticator": {
+  "name": "Microsoft Authenticator",
+  "genre": "BUSINESS",
+  "shares": true
+ },
+ "com.backdrops.wallpapers": {
+  "name": "Backdrops",
+  "genre": "PERSONALIZATION",
+  "sells": {
+   "INR": "₹65 - ₹899",
+   "USD": "$0.99 - $9.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.bambuna.podcastaddict": {
+  "name": "Podcast Addict",
+  "genre": "MUSIC_AND_AUDIO",
+  "sells": {
+   "INR": "₹330 - ₹5,400",
+   "USD": "$2.99 - $48.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.bitsmedia.android.muslimpro": {
+  "name": "Muslim Pro",
+  "genre": "LIFESTYLE",
+  "sells": {
+   "INR": "₹49 - ₹21,400",
+   "USD": "$0.99 - $214.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.bittorrent.client": {
+  "name": "BitTorrent",
+  "genre": "VIDEO_PLAYERS",
+  "sells": {
+   "INR": "₹290 - ₹2,200",
+   "USD": "$2.99 - $19.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.block.juggle": {
+  "name": "Block Blast!",
+  "genre": "GAME_PUZZLE",
+  "sells": {
+   "INR": "₹500 - ₹4,950",
+   "USD": "$4.99 - $49.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.box.android": {
+  "name": "Box",
+  "genre": "BUSINESS",
+  "shares": true
+ },
+ "com.brakefield.painter": {
+  "name": "Infinite Painter",
+  "genre": "ART_AND_DESIGN",
+  "sells": {
+   "INR": "₹38 - ₹650",
+   "USD": "$1.99 - $9.99"
+  },
+  "shares": true
+ },
+ "com.brave.browser": {
+  "name": "Brave Private Web Browser, VPN",
+  "genre": "COMMUNICATION",
+  "sells": {
+   "INR": "₹990 - ₹14,900",
+   "USD": "$9.99 - $149.99"
+  },
+  "ads": true
+ },
+ "com.burockgames.timeclocker": {
+  "name": "StayFree",
+  "genre": "PRODUCTIVITY",
+  "shares": true
+ },
+ "com.byairapp.android": {
+  "name": "byAir",
+  "genre": "TRAVEL_AND_LOCAL",
+  "sells": {
+   "INR": "₹239 - ₹27,300",
+   "USD": "$4.99 - $249.99"
+  },
+  "shares": true
+ },
+ "com.calm.android": {
+  "name": "Calm",
+  "genre": "HEALTH_AND_FITNESS",
+  "sells": {
+   "INR": "₹1,600 - ₹7,700",
+   "USD": "$0.99 - $399.99"
+  },
+  "shares": true
+ },
+ "com.camerasideas.instashot": {
+  "name": "InShot",
+  "genre": "PHOTOGRAPHY",
+  "sells": {
+   "INR": "₹65 - ₹19,300",
+   "USD": "$0.99 - $199.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.canva.editor": {
+  "name": "Canva",
+  "genre": "ART_AND_DESIGN",
+  "sells": {
+   "INR": "₹18 - ₹13,500",
+   "USD": "$1.49 - $300"
+  }
+ },
+ "com.catalinagroup.callrecorder": {
+  "name": "Cube ACR",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹79.99 - ₹749.99",
+   "USD": "$1.99 - $25.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.chess": {
+  "name": "Chess.com",
+  "genre": "GAME_BOARD",
+  "sells": {
+   "INR": "₹54.88 - ₹11,300",
+   "USD": "$1 - $229.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.chimbori.hermitcrab": {
+  "name": "Hermit",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹90 - ₹1,000",
+   "USD": "$0.99 - $9.99"
+  }
+ },
+ "com.citymapper.app.release": {
+  "name": "Citymapper",
+  "genre": "MAPS_AND_NAVIGATION",
+  "sells": {
+   "INR": "₹135 - ₹8,500",
+   "USD": "$1.49 - $99.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.cliffweitzman.speechify2": {
+  "name": "Speechify",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹50 - ₹12,400",
+   "USD": "$0.49 - $139.99"
+  }
+ },
+ "com.cloudflare.onedotonedotonedotone": {
+  "name": "1.1.1.1 + WARP",
+  "genre": "TOOLS",
+  "sells": {
+   "USD": "$4.99"
+  },
+  "shares": true
+ },
+ "com.coffeebeanventures.easyvoicerecorder": {
+  "name": "Easy Voice Recorder",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹150 - ₹520",
+   "USD": "$1.49 - $4.99"
+  },
+  "ads": true
+ },
+ "com.cricbuzz.android": {
+  "name": "Cricbuzz",
+  "genre": "SPORTS",
+  "sells": {
+   "INR": "₹1,200",
+   "USD": "$9.99 - $79.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.crunchyroll.crunchyroid": {
+  "name": "Crunchyroll",
+  "genre": "ENTERTAINMENT",
+  "sells": {
+   "INR": "₹99 - ₹8,900",
+   "USD": "$9.99 - $179.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.dashlane": {
+  "name": "Dashlane",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹31.20 - ₹16,248.53",
+   "USD": "$3.49 - $194.99"
+  },
+  "shares": true
+ },
+ "com.dayoneapp.dayone": {
+  "name": "Day One",
+  "genre": "LIFESTYLE",
+  "sells": {
+   "INR": "₹260 - ₹9,800",
+   "USD": "$2.99 - $99.99"
+  }
+ },
+ "com.deepl.mobiletranslator": {
+  "name": "DeepL",
+  "genre": "BOOKS_AND_REFERENCE",
+  "sells": {
+   "INR": "₹799.99 - ₹45,828",
+   "USD": "$10.49 - $384"
+  },
+  "shares": true
+ },
+ "com.delphicoder.flud": {
+  "name": "Flud",
+  "genre": "VIDEO_PLAYERS",
+  "sells": {
+   "INR": "₹199 - ₹240",
+   "USD": "$3.99 - $4.99"
+  },
+  "ads": true
+ },
+ "com.devhd.feedly": {
+  "name": "Feedly",
+  "genre": "NEWS_AND_MAGAZINES",
+  "sells": {
+   "INR": "₹650 - ₹6,200",
+   "USD": "$7.99 - $69.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.dictionary": {
+  "name": "Dictionary.com",
+  "genre": "BOOKS_AND_REFERENCE",
+  "ads": true
+ },
+ "com.digibites.accubattery": {
+  "name": "AccuBattery",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹30 - ₹620",
+   "USD": "$1.19 - $24.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.discord": {
+  "name": "Discord",
+  "genre": "COMMUNICATION",
+  "sells": {
+   "INR": "₹80 - ₹23,800",
+   "USD": "$0.99 - $274.94"
+  },
+  "shares": true
+ },
+ "com.disney.disneyplus": {
+  "name": "Disney+",
+  "genre": "ENTERTAINMENT",
+  "shares": true
+ },
+ "com.dropbox.android": {
+  "name": "Dropbox",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹65 - ₹19,000",
+   "USD": "$5.99 - $299.99"
+  },
+  "shares": true
+ },
+ "com.dubox.drive": {
+  "name": "TeraBox",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹9 - ₹53,200",
+   "USD": "$0.09 - $499.99"
+  },
+  "ads": true
+ },
+ "com.duckduckgo.mobile.android": {
+  "name": "DuckDuckGo",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "USD": "$9.99 - $199.99"
+  }
+ },
+ "com.duolingo": {
+  "name": "Duolingo",
+  "genre": "EDUCATION",
+  "sells": {
+   "INR": "₹19 - ₹19,900",
+   "USD": "$0.99 - $239.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.dv.adm": {
+  "name": "ADM",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹85 - ₹2,000",
+   "USD": "$0.99 - $19.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.easybrain.sudoku.android": {
+  "name": "Sudoku.com",
+  "genre": "GAME_PUZZLE",
+  "sells": {
+   "INR": "₹240 - ₹999",
+   "USD": "$2.49 - $14.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.estmob.android.sendanywhere": {
+  "name": "Send Anywhere",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹1,450",
+   "USD": "$14.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.estrongs.android.pop": {
+  "name": "ES File Explorer"
+ },
+ "com.eterno": {
+  "name": "Dailyhunt",
+  "genre": "NEWS_AND_MAGAZINES",
+  "sells": {
+   "INR": "₹10 - ₹4,100",
+   "USD": "$0.49 - $15.99"
+  },
+  "ads": true
+ },
+ "com.evernote": {
+  "name": "Evernote",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹59.88 - ₹16,700",
+   "USD": "$1 - $254.89"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.expressvpn.vpn": {
+  "name": "ExpressVPN",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹499 - ₹11,511.84",
+   "USD": "$9.99 - $999"
+  }
+ },
+ "com.eyecon.global": {
+  "name": "Eyecon Caller ID & Spam Block",
+  "genre": "COMMUNICATION",
+  "sells": {
+   "INR": "₹10 - ₹4,490",
+   "USD": "$0.49 - $149.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.facebook.katana": {
+  "name": "Facebook",
+  "genre": "SOCIAL",
+  "sells": {
+   "INR": "₹5 - ₹8,40,000",
+   "USD": "$0.05 - $10,000"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.facebook.lite": {
+  "name": "Facebook Lite",
+  "genre": "SOCIAL",
+  "sells": {
+   "INR": "₹9 - ₹17,600",
+   "USD": "$0.29 - $179.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.facebook.orca": {
+  "name": "Messenger",
+  "genre": "COMMUNICATION",
+  "sells": {
+   "INR": "₹5 - ₹8,40,000",
+   "USD": "$0.05 - $7,999.99"
+  },
+  "shares": true
+ },
+ "com.fast.free.unblock.secure.vpn": {
+  "name": "Secure VPN",
+  "genre": "TOOLS",
+  "sells": {
+   "USD": "$1.99 - $59.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.fastemulator.gba": {
+  "name": "My Boy!",
+  "genre": "GAME_ARCADE",
+  "shares": true
+ },
+ "com.fatsecret.android": {
+  "name": "FatSecret",
+  "genre": "HEALTH_AND_FITNESS",
+  "sells": {
+   "INR": "₹829 - ₹6,000",
+   "USD": "$14.99 - $59.99"
+  },
+  "shares": true
+ },
+ "com.firsty.app": {
+  "name": "Firsty",
+  "genre": "TRAVEL_AND_LOCAL",
+  "ads": true
+ },
+ "com.fitnesskeeper.runkeeper.pro": {
+  "name": "Runkeeper",
+  "genre": "HEALTH_AND_FITNESS",
+  "sells": {
+   "INR": "₹53.16 - ₹4,999",
+   "USD": "$0.99 - $49.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.flightradar24free": {
+  "name": "Flightradar24",
+  "genre": "TRAVEL_AND_LOCAL",
+  "sells": {
+   "INR": "₹90 - ₹7,800",
+   "USD": "$1.49 - $69.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.flipkart.android": {
+  "name": "Flipkart Online Shopping App",
+  "genre": "SHOPPING",
+  "ads": true,
+  "shares": true
+ },
+ "com.flyersoft.moonreader": {
+  "name": "Moon+ Reader",
+  "genre": "BOOKS_AND_REFERENCE",
+  "sells": {
+   "INR": "₹85",
+   "USD": "$0.99"
+  },
+  "ads": true
+ },
+ "com.flyersoft.moonreaderp": {
+  "name": "Moon+ Reader Pro",
+  "genre": "BOOKS_AND_REFERENCE"
+ },
+ "com.foxdebug.acodefree": {
+  "name": "Acode",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹15 - ₹10,000",
+   "USD": "$0.29 - $114.99"
+  },
+  "ads": true
+ },
+ "com.gaana": {
+  "name": "Gaana",
+  "genre": "MUSIC_AND_AUDIO",
+  "sells": {
+   "INR": "₹10 - ₹4,300",
+   "USD": "$0.99 - $49.99"
+  },
+  "shares": true
+ },
+ "com.gamma.scan": {
+  "name": "QR & Barcode Scanner",
+  "genre": "TOOLS",
+  "ads": true
+ },
+ "com.getsomeheadspace.android": {
+  "name": "Headspace",
+  "genre": "HEALTH_AND_FITNESS",
+  "sells": {
+   "INR": "₹120 - ₹8,300",
+   "USD": "$4.99 - $119.99"
+  },
+  "shares": true
+ },
+ "com.github.android": {
+  "name": "GitHub",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹990 - ₹11,200",
+   "USD": "$9.99 - $99.99"
+  }
+ },
+ "com.glasswire.android": {
+  "name": "GlassWire",
+  "genre": "TOOLS"
+ },
+ "com.glympse.android.glympse": {
+  "name": "Glympse",
+  "genre": "MAPS_AND_NAVIGATION",
+  "sells": {
+   "INR": "₹150 - ₹19,600",
+   "USD": "$1.49 - $199.99"
+  },
+  "ads": true
+ },
+ "com.goodnotes.android.app": {
+  "name": "Goodnotes",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹49 - ₹9,900",
+   "USD": "$0.49 - $99.99"
+  },
+  "shares": true
+ },
+ "com.goodreads": {
+  "name": "Goodreads",
+  "genre": "BOOKS_AND_REFERENCE",
+  "ads": true,
+  "shares": true
+ },
+ "com.google.android.GoogleCamera": {
+  "name": "Google Camera",
+  "genre": "PHOTOGRAPHY"
+ },
+ "com.google.android.apps.authenticator2": {
+  "name": "Google Authenticator",
+  "genre": "TOOLS"
+ },
+ "com.google.android.apps.bard": {
+  "name": "Gemini",
+  "genre": "PRODUCTIVITY"
+ },
+ "com.google.android.apps.chromecast.app": {
+  "name": "Google Home",
+  "genre": "LIFESTYLE",
+  "sells": {
+   "INR": "₹4 - ₹84,000",
+   "USD": "$0.05 - $999.99"
+  }
+ },
+ "com.google.android.apps.docs": {
+  "name": "Google Drive",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹65 - ₹69,600",
+   "USD": "$0.99 - $1,024"
+  }
+ },
+ "com.google.android.apps.dynamite": {
+  "name": "Google Chat",
+  "genre": "BUSINESS"
+ },
+ "com.google.android.apps.magazines": {
+  "name": "Google News",
+  "genre": "NEWS_AND_MAGAZINES",
+  "ads": true
+ },
+ "com.google.android.apps.maps": {
+  "name": "Google Maps",
+  "genre": "TRAVEL_AND_LOCAL",
+  "ads": true
+ },
+ "com.google.android.apps.messaging": {
+  "name": "Google Messages",
+  "genre": "COMMUNICATION",
+  "shares": true
+ },
+ "com.google.android.apps.nbu.files": {
+  "name": "Files by Google",
+  "genre": "TOOLS"
+ },
+ "com.google.android.apps.photos": {
+  "name": "Google Photos",
+  "genre": "PHOTOGRAPHY"
+ },
+ "com.google.android.apps.photosgo": {
+  "name": "Gallery by Google",
+  "genre": "PHOTOGRAPHY"
+ },
+ "com.google.android.apps.recorder": {
+  "name": "Google Recorder",
+  "genre": "TOOLS"
+ },
+ "com.google.android.apps.tachyon": {
+  "name": "Google Meet",
+  "genre": "COMMUNICATION"
+ },
+ "com.google.android.apps.translate": {
+  "name": "Google Translate",
+  "genre": "TOOLS"
+ },
+ "com.google.android.apps.wellbeing": {
+  "name": "Digital Wellbeing",
+  "genre": "TOOLS"
+ },
+ "com.google.android.apps.youtube.music": {
+  "name": "YouTube Music",
+  "genre": "MUSIC_AND_AUDIO",
+  "sells": {
+   "INR": "₹4 - ₹84,000",
+   "USD": "$0.05 - $999.99"
+  },
+  "ads": true
+ },
+ "com.google.android.calculator": {
+  "name": "Google Calculator",
+  "genre": "TOOLS"
+ },
+ "com.google.android.calendar": {
+  "name": "Google Calendar",
+  "genre": "PRODUCTIVITY"
+ },
+ "com.google.android.contacts": {
+  "name": "Google Contacts",
+  "genre": "COMMUNICATION"
+ },
+ "com.google.android.deskclock": {
+  "name": "Google Clock",
+  "genre": "TOOLS"
+ },
+ "com.google.android.dialer": {
+  "name": "Google Phone",
+  "genre": "TOOLS"
+ },
+ "com.google.android.gm": {
+  "name": "Gmail",
+  "genre": "COMMUNICATION",
+  "ads": true
+ },
+ "com.google.android.gms": {
+  "name": "Google Play services",
+  "genre": "TOOLS"
+ },
+ "com.google.android.inputmethod.latin": {
+  "name": "Gboard",
+  "genre": "TOOLS"
+ },
+ "com.google.android.keep": {
+  "name": "Google Keep",
+  "genre": "PRODUCTIVITY"
+ },
+ "com.google.android.tts": {
+  "name": "Google Speech Services",
+  "genre": "TOOLS"
+ },
+ "com.google.android.youtube": {
+  "name": "YouTube",
+  "genre": "VIDEO_PLAYERS",
+  "sells": {
+   "INR": "₹4 - ₹84,000",
+   "USD": "$0.05 - $999.99"
+  },
+  "ads": true
+ },
+ "com.google.chromeremotedesktop": {
+  "name": "Chrome Remote Desktop",
+  "genre": "TOOLS"
+ },
+ "com.graymatrix.did": {
+  "name": "ZEE5",
+  "genre": "ENTERTAINMENT",
+  "sells": {
+   "INR": "₹5 - ₹2,699",
+   "USD": "$0.99 - $79.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.greenstone.pocketwhip": {
+  "name": "Pocket Whip",
+  "genre": "ENTERTAINMENT",
+  "sells": {
+   "INR": "₹50 - ₹190",
+   "USD": "$0.49 - $1.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.groundspeak.geocaching.intro": {
+  "name": "Geocaching",
+  "genre": "HEALTH_AND_FITNESS",
+  "sells": {
+   "INR": "₹381.98 - ₹2,499",
+   "USD": "$5.99 - $39.99"
+  },
+  "shares": true
+ },
+ "com.habitnow": {
+  "name": "HabitNow",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹80 - ₹798",
+   "USD": "$0.99 - $11.99"
+  }
+ },
+ "com.habitrpg.android.habitica": {
+  "name": "Habitica",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹30 - ₹4,050",
+   "USD": "$0.99 - $47.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.healthifyme.basic": {
+  "name": "HealthifyMe",
+  "genre": "HEALTH_AND_FITNESS",
+  "sells": {
+   "INR": "₹75 - ₹15,200",
+   "USD": "$0.99 - $149.99"
+  },
+  "shares": true
+ },
+ "com.hecorat.screenrecorder.free": {
+  "name": "AZ Screen Recorder",
+  "genre": "VIDEO_PLAYERS",
+  "sells": {
+   "INR": "₹240 - ₹2,900",
+   "USD": "$2.49 - $25.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.hellochinese": {
+  "name": "HelloChinese",
+  "genre": "EDUCATION",
+  "sells": {
+   "INR": "₹490 - ₹11,600",
+   "USD": "$4.99 - $149.99"
+  }
+ },
+ "com.hevy": {
+  "name": "Hevy",
+  "genre": "HEALTH_AND_FITNESS",
+  "sells": {
+   "INR": "₹249 - ₹5,900",
+   "USD": "$2.99 - $74.99"
+  }
+ },
+ "com.hsv.freeadblockerbrowser": {
+  "name": "Free Adblocker Browser",
+  "genre": "COMMUNICATION",
+  "sells": {
+   "INR": "₹10 - ₹11,200",
+   "USD": "$0.49 - $114.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.huami.watch.hmwatchmanager": {
+  "name": "Zepp",
+  "genre": "SPORTS",
+  "sells": {
+   "INR": "₹200",
+   "USD": "$0.05 - $89.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.hyperdotstudios.swampattack2": {
+  "name": "Swamp Attack 2",
+  "genre": "GAME_ACTION",
+  "sells": {
+   "INR": "₹20 - ₹17,700",
+   "USD": "$0.99 - $174.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.ideashower.readitlater.pro": {
+  "name": "Pocket"
+ },
+ "com.ilovepdf.www": {
+  "name": "iLovePDF",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹380 - ₹3,900",
+   "USD": "$5.99 - $46.99"
+  }
+ },
+ "com.imdb.mobile": {
+  "name": "IMDb",
+  "genre": "ENTERTAINMENT",
+  "ads": true,
+  "shares": true
+ },
+ "com.innologica.inoreader": {
+  "name": "Inoreader",
+  "genre": "NEWS_AND_MAGAZINES",
+  "sells": {
+   "INR": "₹800 - ₹7,900",
+   "USD": "$8.99 - $89.99"
+  }
+ },
+ "com.instagram.android": {
+  "name": "Instagram",
+  "genre": "SOCIAL",
+  "sells": {
+   "INR": "₹5 - ₹4,28,399",
+   "USD": "$0.19 - $10,000"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.instagram.barcelona": {
+  "name": "Threads",
+  "genre": "SOCIAL",
+  "sells": {
+   "INR": "₹100 - ₹14,300",
+   "USD": "$0.99 - $131.99"
+  },
+  "shares": true
+ },
+ "com.instagram.lite": {
+  "name": "Instagram Lite",
+  "genre": "SOCIAL",
+  "shares": true
+ },
+ "com.instantbits.cast.webvideo": {
+  "name": "Web Video Cast",
+  "genre": "VIDEO_PLAYERS",
+  "sells": {
+   "INR": "₹0.80 - ₹84,000",
+   "USD": "$1.49 - $6.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.instapaper.android": {
+  "name": "Instapaper",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹60.01 - ₹1,490",
+   "USD": "$1 - $59.99"
+  }
+ },
+ "com.internet.speed.meter.lite": {
+  "name": "Internet Speed Meter Lite",
+  "genre": "TOOLS",
+  "ads": true,
+  "shares": true
+ },
+ "com.intsig.camscanner": {
+  "name": "CamScanner",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "USD": "$0.49 - $399.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.jeremysteckling.facerrel": {
+  "name": "Facer Watch Faces",
+  "genre": "PERSONALIZATION",
+  "sells": {
+   "INR": "₹4 - ₹84,000",
+   "USD": "$0.05 - $999.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.jio.media.jiobeats": {
+  "name": "JioSaavn",
+  "genre": "MUSIC_AND_AUDIO",
+  "sells": {
+   "INR": "₹10 - ₹4,150",
+   "USD": "$0.49 - $59.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.journey.app": {
+  "name": "Journey",
+  "genre": "LIFESTYLE",
+  "sells": {
+   "INR": "₹70 - ₹19,600",
+   "USD": "$0.99 - $199.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.kick.mobile": {
+  "name": "KICK",
+  "genre": "ENTERTAINMENT",
+  "sells": {
+   "INR": "₹200 - ₹43,300",
+   "USD": "$1.59 - $384.99"
+  }
+ },
+ "com.kii.safe": {
+  "name": "Keepsafe",
+  "genre": "PHOTOGRAPHY",
+  "sells": {
+   "INR": "₹50 - ₹20,500",
+   "USD": "$0.99 - $299.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.labs.merlinbirdid.app": {
+  "name": "Merlin Bird ID",
+  "genre": "BOOKS_AND_REFERENCE"
+ },
+ "com.lastpass.lpandroid": {
+  "name": "LastPass",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹59.30 - ₹3,000",
+   "USD": "$0.99 - $35.99"
+  },
+  "shares": true
+ },
+ "com.lemon.lvoverseas": {
+  "name": "CapCut",
+  "genre": "VIDEO_PLAYERS",
+  "sells": {
+   "USD": "$0.49 - $900"
+  },
+  "shares": true
+ },
+ "com.lenovo.anyshare.gps": {
+  "name": "SHAREit"
+ },
+ "com.letterboxd.letterboxd": {
+  "name": "Letterboxd",
+  "genre": "SOCIAL",
+  "sells": {
+   "INR": "₹120 - ₹3,990",
+   "USD": "$0.99 - $48.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.life360.android.safetymapd": {
+  "name": "Life360",
+  "genre": "LIFESTYLE",
+  "sells": {
+   "INR": "₹95 - ₹25,300",
+   "USD": "$1.49 - $249.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.linkedin.android": {
+  "name": "LinkedIn",
+  "genre": "BUSINESS",
+  "sells": {
+   "INR": "₹299 - ₹70,799.88",
+   "USD": "$5.99 - $917.79"
+  },
+  "ads": true
+ },
+ "com.llamalab.automate": {
+  "name": "Automate",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹110",
+   "USD": "$4.99"
+  },
+  "shares": true
+ },
+ "com.lonelycatgames.Xplore": {
+  "name": "X-plore File Manager",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹150 - ₹1,500",
+   "USD": "$1.70 - $17"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.lumina.wallpapers": {
+  "name": "Lumina",
+  "genre": "PERSONALIZATION",
+  "sells": {
+   "INR": "₹130 - ₹1,450",
+   "USD": "$1.49 - $14.99"
+  },
+  "ads": true
+ },
+ "com.maxmpz.audioplayer": {
+  "name": "Poweramp",
+  "genre": "MUSIC_AND_AUDIO",
+  "sells": {
+   "INR": "₹45 - ₹990",
+   "USD": "$0.49 - $9.99"
+  }
+ },
+ "com.mchutov.Quranify": {
+  "name": "Quranify",
+  "genre": "LIBRARIES_AND_DEMO",
+  "sells": {
+   "INR": "₹169 - ₹4,650",
+   "USD": "$9.99 - $79.99"
+  },
+  "shares": true
+ },
+ "com.medibang.android.paint.tablet": {
+  "name": "MediBang Paint",
+  "genre": "ART_AND_DESIGN",
+  "sells": {
+   "INR": "₹240 - ₹790",
+   "USD": "$2.49 - $8.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.medisafe.android.client": {
+  "name": "Medisafe",
+  "genre": "HEALTH_AND_FITNESS",
+  "sells": {
+   "INR": "₹290 - ₹5,400",
+   "USD": "$2.99 - $54.99"
+  },
+  "ads": true
+ },
+ "com.medium.reader": {
+  "name": "Medium",
+  "genre": "NEWS_AND_MAGAZINES",
+  "sells": {
+   "INR": "₹420 - ₹16,900",
+   "USD": "$4.99 - $149.99"
+  }
+ },
+ "com.meesho.supply": {
+  "name": "Meesho",
+  "genre": "SHOPPING",
+  "ads": true,
+  "shares": true
+ },
+ "com.melodis.midomiMusicIdentifier.freemium": {
+  "name": "SoundHound",
+  "genre": "MUSIC_AND_AUDIO",
+  "sells": {
+   "INR": "₹90 - ₹370",
+   "USD": "$0.99 - $5.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.merriamwebster": {
+  "name": "Merriam-Webster",
+  "genre": "BOOKS_AND_REFERENCE",
+  "sells": {
+   "INR": "₹140 - ₹1,050",
+   "USD": "$1.99 - $9.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.mi.android.globalFileexplorer": {
+  "name": "File Manager",
+  "genre": "TOOLS",
+  "ads": true
+ },
+ "com.michaldrabik.showly2": {
+  "name": "Showly",
+  "genre": "ENTERTAINMENT",
+  "sells": {
+   "INR": "₹40 - ₹500",
+   "USD": "$0.99 - $14.99"
+  },
+  "ads": true
+ },
+ "com.microsoft.emmx": {
+  "name": "Edge",
+  "genre": "COMMUNICATION",
+  "sells": {
+   "INR": "₹689 - ₹19,999",
+   "USD": "$9.99 - $199.99"
+  },
+  "shares": true
+ },
+ "com.microsoft.office.officehubrow": {
+  "name": "Microsoft 365",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹5 - ₹19,999",
+   "USD": "$0.49 - $199.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.microsoft.office.officelens": {
+  "name": "Microsoft Lens"
+ },
+ "com.microsoft.office.onenote": {
+  "name": "OneNote",
+  "genre": "PRODUCTIVITY"
+ },
+ "com.microsoft.office.outlook": {
+  "name": "Outlook",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹149 - ₹819",
+   "USD": "$1.99 - $12.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.microsoft.office.word": {
+  "name": "Microsoft Word",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹61.49 - ₹19,999",
+   "USD": "$0.99 - $199.99"
+  },
+  "shares": true
+ },
+ "com.microsoft.rdc.androidx": {
+  "name": "Windows App",
+  "genre": "BUSINESS"
+ },
+ "com.microsoft.skydrive": {
+  "name": "OneDrive",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹70 - ₹8,199",
+   "USD": "$0.99 - $129.99"
+  }
+ },
+ "com.microsoft.teams": {
+  "name": "Microsoft Teams",
+  "genre": "BUSINESS",
+  "sells": {
+   "INR": "₹689 - ₹8,199",
+   "USD": "$9.99 - $129.99"
+  },
+  "shares": true
+ },
+ "com.microsoft.translator": {
+  "name": "Microsoft Translator",
+  "genre": "PRODUCTIVITY"
+ },
+ "com.miui.calculator": {
+  "name": "Mi Calculator",
+  "genre": "TOOLS"
+ },
+ "com.miui.cleanmaster": {
+  "name": "Mi Cleaner"
+ },
+ "com.miui.gallery": {
+  "name": "Mi Gallery"
+ },
+ "com.miui.screenrecorder": {
+  "name": "Mi Screen Recorder"
+ },
+ "com.miui.weather2": {
+  "name": "Weather",
+  "genre": "WEATHER"
+ },
+ "com.mobilityware.solitaire": {
+  "name": "Solitaire",
+  "genre": "GAME_CARD",
+  "sells": {
+   "INR": "₹170 - ₹2,450",
+   "USD": "$1.99 - $29.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.mojang.minecraftpe": {
+  "name": "Minecraft",
+  "genre": "GAME_ARCADE",
+  "sells": {
+   "INR": "₹24.80 - ₹5,629",
+   "USD": "$0.99 - $49.99"
+  },
+  "shares": true
+ },
+ "com.mxtech.videoplayer.ad": {
+  "name": "MX Player",
+  "genre": "VIDEO_PLAYERS",
+  "sells": {
+   "INR": "₹4 - ₹19,671",
+   "USD": "$0.49 - $239.99"
+  },
+  "ads": true
+ },
+ "com.mxtech.videoplayer.pro": {
+  "name": "MX Player Pro"
+ },
+ "com.myfitnesspal.android": {
+  "name": "MyFitnessPal",
+  "genre": "HEALTH_AND_FITNESS",
+  "sells": {
+   "INR": "₹100 - ₹10,200",
+   "USD": "$0.99 - $99.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.naver.labs.translator": {
+  "name": "Papago",
+  "genre": "TOOLS",
+  "shares": true
+ },
+ "com.naver.linewebtoon": {
+  "name": "WEBTOON",
+  "genre": "COMICS",
+  "sells": {
+   "INR": "₹15 - ₹18,800",
+   "USD": "$0.29 - $199.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.nemo.vidmate": {
+  "name": "VidMate"
+ },
+ "com.netflix.mediaclient": {
+  "name": "Netflix",
+  "genre": "ENTERTAINMENT"
+ },
+ "com.nexstreaming.app.kinemasterfree": {
+  "name": "KineMaster",
+  "genre": "VIDEO_PLAYERS",
+  "sells": {
+   "INR": "₹9 - ₹4,150",
+   "USD": "$0.19 - $77.77"
+  },
+  "ads": true
+ },
+ "com.nike.plusgps": {
+  "name": "Nike Run Club",
+  "genre": "HEALTH_AND_FITNESS"
+ },
+ "com.niksoftware.snapseed": {
+  "name": "Snapseed",
+  "genre": "PHOTOGRAPHY"
+ },
+ "com.nintendo.zaka": {
+  "name": "Mario Kart Tour",
+  "genre": "GAME_ACTION",
+  "sells": {
+   "INR": "₹179 - ₹5,900",
+   "USD": "$1.99 - $69.99"
+  },
+  "shares": true
+ },
+ "com.nis.app": {
+  "name": "Inshorts",
+  "genre": "NEWS_AND_MAGAZINES",
+  "ads": true
+ },
+ "com.noctuasoftware.stellarium_free": {
+  "name": "Stellarium",
+  "genre": "EDUCATION",
+  "sells": {
+   "INR": "₹19.99 - ₹279",
+   "USD": "$1.99 - $19.99"
+  },
+  "shares": true
+ },
+ "com.nordvpn.android": {
+  "name": "NordVPN",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹259.99 - ₹19,700",
+   "USD": "$2.99 - $199.99"
+  }
+ },
+ "com.onepassword.android": {
+  "name": "1Password",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹520 - ₹33,400",
+   "USD": "$4.99 - $299.99"
+  },
+  "shares": true
+ },
+ "com.openai.chatgpt": {
+  "name": "ChatGPT",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹399 - ₹52,900",
+   "USD": "$5 - $500"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.opera.browser": {
+  "name": "Opera",
+  "genre": "COMMUNICATION",
+  "sells": {
+   "INR": "₹599 - ₹3,999",
+   "USD": "$7.99 - $39.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.outfit7.movingeye.swampattack": {
+  "name": "Swamp Attack",
+  "genre": "GAME_ACTION",
+  "sells": {
+   "INR": "₹15 - ₹10,900",
+   "USD": "$0.49 - $99.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.ovelin.guitartuna": {
+  "name": "GuitarTuna",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹39.99 - ₹4,990",
+   "USD": "$0.99 - $139.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.overdevs.at4k": {
+  "name": "AT4K Launcher",
+  "genre": "PERSONALIZATION",
+  "sells": {
+   "INR": "₹460",
+   "USD": "$4.99"
+  }
+ },
+ "com.overlook.android.fing": {
+  "name": "Fing",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹95 - ₹6,000",
+   "USD": "$0.99 - $69.99"
+  }
+ },
+ "com.paget96.batteryguru": {
+  "name": "Battery Guru",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹100 - ₹1,400",
+   "USD": "$0.89 - $12.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.pandora.android": {
+  "name": "Pandora",
+  "genre": "MUSIC_AND_AUDIO",
+  "sells": {
+   "INR": "₹5.99 - ₹2,400",
+   "USD": "$0.99 - $12.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.picsart.studio": {
+  "name": "PicsArt",
+  "genre": "PHOTOGRAPHY",
+  "sells": {
+   "INR": "₹29 - ₹42,800.38",
+   "USD": "$0.99 - $450"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.pinterest": {
+  "name": "Pinterest",
+  "genre": "LIFESTYLE",
+  "sells": {
+   "USD": "$5.88 - $329.41"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.piriform.ccleaner": {
+  "name": "CCleaner",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹24 - ₹4,450",
+   "USD": "$1.39 - $39.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.pittvandewitt.wavelet": {
+  "name": "Wavelet",
+  "genre": "MUSIC_AND_AUDIO",
+  "sells": {
+   "INR": "₹149",
+   "USD": "$4.99"
+  }
+ },
+ "com.playit.videoplayer": {
+  "name": "PLAYit",
+  "genre": "VIDEO_PLAYERS",
+  "sells": {
+   "INR": "₹85 - ₹2,550",
+   "USD": "$0.99 - $25.99"
+  },
+  "ads": true
+ },
+ "com.plexapp.android": {
+  "name": "Plex",
+  "genre": "ENTERTAINMENT",
+  "sells": {
+   "INR": "₹65 - ₹84,000",
+   "USD": "$0.99 - $949.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.qidian.Int.reader": {
+  "name": "WebNovel",
+  "genre": "BOOKS_AND_REFERENCE",
+  "sells": {
+   "INR": "₹75 - ₹32,700",
+   "USD": "$0.99 - $299.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.quizlet.quizletandroid": {
+  "name": "Quizlet",
+  "genre": "EDUCATION",
+  "sells": {
+   "INR": "₹7 - ₹3,150",
+   "USD": "$1.99 - $44.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.rarlab.rar": {
+  "name": "RAR",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹120 - ₹160",
+   "USD": "$0.99 - $2.49"
+  }
+ },
+ "com.realbyteapps.moneymanagerfree": {
+  "name": "Money Manager Expense & Budget",
+  "genre": "FINANCE",
+  "sells": {
+   "INR": "₹99 - ₹1,800",
+   "USD": "$2.49 - $20.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.reddit.frontpage": {
+  "name": "Reddit",
+  "genre": "SOCIAL",
+  "sells": {
+   "INR": "₹200 - ₹19,800",
+   "USD": "$1.99 - $199.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.rhmsoft.edit": {
+  "name": "QuickEdit",
+  "genre": "PRODUCTIVITY",
+  "ads": true
+ },
+ "com.rumble.battles": {
+  "name": "Rumble",
+  "genre": "VIDEO_PLAYERS",
+  "sells": {
+   "INR": "₹100 - ₹50,100",
+   "USD": "$0.99 - $499.99"
+  },
+  "ads": true
+ },
+ "com.runtastic.android": {
+  "name": "adidas Running",
+  "genre": "HEALTH_AND_FITNESS",
+  "ads": true
+ },
+ "com.samsung.android.app.contacts": {
+  "name": "Samsung Contacts"
+ },
+ "com.samsung.android.app.notes": {
+  "name": "Samsung Notes",
+  "genre": "PRODUCTIVITY"
+ },
+ "com.samsung.android.app.watchmanager": {
+  "name": "Galaxy Wearable",
+  "genre": "TOOLS",
+  "shares": true
+ },
+ "com.samsung.android.calendar": {
+  "name": "Samsung Calendar",
+  "genre": "PRODUCTIVITY"
+ },
+ "com.samsung.android.dialer": {
+  "name": "Samsung Phone"
+ },
+ "com.samsung.android.messaging": {
+  "name": "Samsung Messages"
+ },
+ "com.samsung.android.oneconnect": {
+  "name": "SmartThings",
+  "genre": "LIFESTYLE",
+  "shares": true
+ },
+ "com.sand.airdroid": {
+  "name": "AirDroid",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹10 - ₹30,000",
+   "USD": "$0.99 - $379.99"
+  },
+  "ads": true
+ },
+ "com.sec.android.app.camera": {
+  "name": "Samsung Camera"
+ },
+ "com.sec.android.app.clockpackage": {
+  "name": "Samsung Clock",
+  "genre": "TOOLS"
+ },
+ "com.sec.android.app.launcher": {
+  "name": "Samsung One UI Home",
+  "genre": "PERSONALIZATION"
+ },
+ "com.sec.android.app.popupcalculator": {
+  "name": "Samsung Calculator",
+  "genre": "TOOLS"
+ },
+ "com.sec.android.app.samsungapps": {
+  "name": "Galaxy Store"
+ },
+ "com.sec.android.app.sbrowser": {
+  "name": "Samsung Internet",
+  "genre": "COMMUNICATION"
+ },
+ "com.sec.android.app.voicenote": {
+  "name": "Samsung Voice Recorder",
+  "genre": "TOOLS"
+ },
+ "com.sec.android.gallery3d": {
+  "name": "Samsung Gallery"
+ },
+ "com.server.auditor.ssh.client": {
+  "name": "Termius",
+  "genre": "BUSINESS",
+  "sells": {
+   "INR": "₹51.19 - ₹5,800",
+   "USD": "$0.99 - $120"
+  },
+  "shares": true
+ },
+ "com.shanga.walli": {
+  "name": "Walli",
+  "genre": "PERSONALIZATION",
+  "sells": {
+   "INR": "₹30 - ₹2,999",
+   "USD": "$0.99 - $29.99"
+  },
+  "ads": true
+ },
+ "com.shazam.android": {
+  "name": "Shazam",
+  "genre": "MUSIC_AND_AUDIO"
+ },
+ "com.sirma.mobile.bible.android": {
+  "name": "YouVersion Bible",
+  "genre": "BOOKS_AND_REFERENCE",
+  "shares": true
+ },
+ "com.skype.raider": {
+  "name": "Skype"
+ },
+ "com.smallpdf.app.android": {
+  "name": "Smallpdf",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹800 - ₹12,000",
+   "USD": "$7.99 - $119.99"
+  },
+  "shares": true
+ },
+ "com.snapchat.android": {
+  "name": "Snapchat",
+  "genre": "COMMUNICATION",
+  "sells": {
+   "INR": "₹9 - ₹25,800",
+   "USD": "$0.49 - $399.99"
+  },
+  "ads": true
+ },
+ "com.snaptube.premium": {
+  "name": "Snaptube"
+ },
+ "com.sofascore.results": {
+  "name": "Sofascore",
+  "genre": "SPORTS",
+  "sells": {
+   "INR": "₹35.60 - ₹356",
+   "USD": "$0.99 - $39.99"
+  },
+  "ads": true
+ },
+ "com.sonelli.juicessh": {
+  "name": "JuiceSSH"
+ },
+ "com.sonyericsson.music": {
+  "name": "Music",
+  "genre": "MUSIC_AND_AUDIO"
+ },
+ "com.sonyliv": {
+  "name": "SonyLIV",
+  "genre": "ENTERTAINMENT",
+  "sells": {
+   "INR": "₹10 - ₹4,150",
+   "USD": "$0.99 - $49.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.soundcloud.android": {
+  "name": "SoundCloud",
+  "genre": "MUSIC_AND_AUDIO",
+  "sells": {
+   "INR": "₹820 - ₹9,700",
+   "USD": "$5.99 - $114"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.spocky.projengmenu": {
+  "name": "Projectivy Launcher",
+  "genre": "PERSONALIZATION",
+  "sells": {
+   "INR": "₹90 - ₹620",
+   "USD": "$0.99 - $7.49"
+  }
+ },
+ "com.spotify.music": {
+  "name": "Spotify",
+  "genre": "MUSIC_AND_AUDIO",
+  "sells": {
+   "INR": "₹139 - ₹11,000",
+   "USD": "$4.99 - $203.88"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.spotlightsix.zentimerlite2": {
+  "name": "Insight Timer",
+  "genre": "HEALTH_AND_FITNESS",
+  "sells": {
+   "INR": "₹132.64 - ₹19,700",
+   "USD": "$1.99 - $199.99"
+  },
+  "shares": true
+ },
+ "com.steadfastinnovation.android.projectpapyrus": {
+  "name": "Squid",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹65 - ₹650",
+   "USD": "$1 - $14.99"
+  }
+ },
+ "com.strava": {
+  "name": "Strava",
+  "genre": "HEALTH_AND_FITNESS",
+  "sells": {
+   "INR": "₹149 - ₹14,000",
+   "USD": "$2.99 - $249.99"
+  },
+  "shares": true
+ },
+ "com.streetwriters.notesnook": {
+  "name": "Notesnook Secure Private Notes",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹95 - ₹41,900",
+   "USD": "$0.99 - $399.99"
+  }
+ },
+ "com.stremio.one": {
+  "name": "Stremio",
+  "genre": "ENTERTAINMENT"
+ },
+ "com.stromming.planta": {
+  "name": "Planta",
+  "genre": "HOUSE_AND_HOME",
+  "sells": {
+   "INR": "₹720 - ₹7,500",
+   "USD": "$7.99 - $69.99"
+  },
+  "shares": true
+ },
+ "com.surfshark.vpnclient.android": {
+  "name": "Surfshark",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹100 - ₹11,600",
+   "USD": "$0.99 - $119.99"
+  }
+ },
+ "com.symantec.mobilesecurity": {
+  "name": "Norton 360",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹65 - ₹51,800",
+   "USD": "$0.99 - $464.99"
+  }
+ },
+ "com.tapastic": {
+  "name": "Tapas",
+  "genre": "COMICS",
+  "sells": {
+   "INR": "₹95 - ₹9,800",
+   "USD": "$0.99 - $99.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.teacapps.barcodescanner": {
+  "name": "QR & Barcode Scanner",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹40 - ₹119",
+   "USD": "$5.99 - $6.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.teamviewer.teamviewer.market.mobile": {
+  "name": "TeamViewer",
+  "genre": "BUSINESS",
+  "sells": {
+   "INR": "₹110 - ₹60,500",
+   "USD": "$0.99 - $610.80"
+  }
+ },
+ "com.teslacoilsw.launcher": {
+  "name": "Nova Launcher",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹110 - ₹11,200",
+   "USD": "$0.99 - $99.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.textra": {
+  "name": "Textra",
+  "genre": "COMMUNICATION",
+  "sells": {
+   "INR": "₹990",
+   "USD": "$14.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.thesortdapp.sortd": {
+  "name": "Albo",
+  "genre": "LIFESTYLE",
+  "sells": {
+   "INR": "₹550 - ₹7,900",
+   "USD": "$4.99 - $69.99"
+  },
+  "shares": true
+ },
+ "com.ticktick.task": {
+  "name": "TickTick",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹123.99 - ₹1,390",
+   "USD": "$1.99 - $49.99"
+  }
+ },
+ "com.todoist": {
+  "name": "Todoist",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹50 - ₹16,500",
+   "USD": "$0.99 - $149.99"
+  }
+ },
+ "com.toggl.giskard": {
+  "name": "Toggl Track",
+  "genre": "PRODUCTIVITY"
+ },
+ "com.touchtype.swiftkey": {
+  "name": "SwiftKey",
+  "genre": "PERSONALIZATION",
+  "ads": true
+ },
+ "com.tozelabs.tvshowtime": {
+  "name": "TV Time",
+  "genre": "ENTERTAINMENT",
+  "shares": true
+ },
+ "com.tradingview.tradingviewapp": {
+  "name": "TradingView",
+  "genre": "FINANCE",
+  "sells": {
+   "INR": "₹990 - ₹56,099",
+   "USD": "$9.99 - $759"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.tranzmate": {
+  "name": "Moovit",
+  "genre": "MAPS_AND_NAVIGATION",
+  "sells": {
+   "INR": "₹50 - ₹10,900",
+   "USD": "$0.99 - $99.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.truecaller": {
+  "name": "Truecaller",
+  "genre": "COMMUNICATION",
+  "sells": {
+   "INR": "₹10 - ₹8,499",
+   "USD": "$0.99 - $449"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.ttxapps.autosync": {
+  "name": "Autosync",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹250 - ₹1,100",
+   "USD": "$2.99 - $11.99"
+  }
+ },
+ "com.ttxapps.drivesync": {
+  "name": "Autosync for Google Drive",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹280 - ₹830",
+   "USD": "$4.99 - $14.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.tubitv": {
+  "name": "Tubi",
+  "genre": "ENTERTAINMENT",
+  "ads": true,
+  "shares": true
+ },
+ "com.tumblr": {
+  "name": "Tumblr",
+  "genre": "SOCIAL",
+  "sells": {
+   "INR": "₹95 - ₹13,700",
+   "USD": "$0.99 - $149.99"
+  },
+  "ads": true
+ },
+ "com.tuya.smart": {
+  "name": "Tuya Smart",
+  "genre": "LIFESTYLE",
+  "sells": {
+   "INR": "₹65 - ₹41,900",
+   "USD": "$0.49 - $369.99"
+  }
+ },
+ "com.twitter.android": {
+  "name": "X",
+  "genre": "NEWS_AND_MAGAZINES",
+  "sells": {
+   "INR": "₹85 - ₹1,41,800",
+   "USD": "$0.99 - $2,600"
+  },
+  "ads": true
+ },
+ "com.univision.prendetv": {
+  "name": "ViX",
+  "genre": "ENTERTAINMENT",
+  "sells": {
+   "INR": "₹290 - ₹6,300",
+   "USD": "$1 - $109.99"
+  },
+  "ads": true
+ },
+ "com.urbandroid.kinestop": {
+  "name": "KineStop",
+  "genre": "HEALTH_AND_FITNESS",
+  "sells": {
+   "INR": "₹85",
+   "USD": "$3.49"
+  }
+ },
+ "com.utorrent.client": {
+  "name": "µTorrent",
+  "genre": "VIDEO_PLAYERS",
+  "sells": {
+   "INR": "₹330",
+   "USD": "$2.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.viber.voip": {
+  "name": "Viber",
+  "genre": "COMMUNICATION",
+  "sells": {
+   "INR": "₹60 - ₹10,200",
+   "USD": "$0.99 - $99.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.vitotechnology.StarWalk2Free": {
+  "name": "Star Walk 2",
+  "genre": "EDUCATION",
+  "sells": {
+   "INR": "₹10 - ₹990",
+   "USD": "$0.99 - $9.99"
+  },
+  "ads": true
+ },
+ "com.vpn.free.hotspot.secure.vpnify": {
+  "name": "vpnify",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹270 - ₹2,700",
+   "USD": "$2.99 - $29.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.wallet.crypto.trustapp": {
+  "name": "Trust Wallet",
+  "genre": "FINANCE"
+ },
+ "com.wallpaperscraft.wallpaper": {
+  "name": "Wallcraft",
+  "genre": "PERSONALIZATION",
+  "sells": {
+   "INR": "₹15 - ₹6,000",
+   "USD": "$0.49 - $64.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.waze": {
+  "name": "Waze",
+  "genre": "MAPS_AND_NAVIGATION",
+  "ads": true,
+  "shares": true
+ },
+ "com.weather.Weather": {
+  "name": "The Weather Channel",
+  "genre": "WEATHER",
+  "sells": {
+   "INR": "₹65 - ₹3,150",
+   "USD": "$0.99 - $29.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.whatsapp": {
+  "name": "WhatsApp",
+  "genre": "COMMUNICATION",
+  "sells": {
+   "INR": "₹25 - ₹22,400",
+   "USD": "$0.40 - $199.99"
+  }
+ },
+ "com.windscribe.vpn": {
+  "name": "Fast VPN & Proxy",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹350 - ₹7,900",
+   "USD": "$3.99 - $94.99"
+  }
+ },
+ "com.winzip.android": {
+  "name": "WinZip",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹60.88 - ₹890",
+   "USD": "$0.99 - $9.99"
+  },
+  "ads": true
+ },
+ "com.xe.currency": {
+  "name": "Xe",
+  "genre": "FINANCE",
+  "ads": true,
+  "shares": true
+ },
+ "com.xiaomi.hm.health": {
+  "name": "Zepp Life",
+  "genre": "HEALTH_AND_FITNESS",
+  "sells": {
+   "INR": "₹45 - ₹4,850",
+   "USD": "$0.49 - $49.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.xiaomi.midrop": {
+  "name": "ShareMe",
+  "genre": "TOOLS",
+  "shares": true
+ },
+ "com.xiaomi.smarthome": {
+  "name": "Xiaomi Home",
+  "genre": "LIFESTYLE",
+  "sells": {
+   "INR": "₹95 - ₹40,200",
+   "USD": "$0.99 - $599.99"
+  }
+ },
+ "com.xiaomi.wearable": {
+  "name": "Mi Fitness",
+  "genre": "HEALTH_AND_FITNESS",
+  "shares": true
+ },
+ "com.xodo.pdf.reader": {
+  "name": "Xodo",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹42 - ₹2,000",
+   "USD": "$2.99 - $109.99"
+  },
+  "shares": true
+ },
+ "com.yablio.sendfilestotv": {
+  "name": "Send Files to TV",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹30 - ₹310",
+   "USD": "$0.99 - $2.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.youneedabudget.evergreen.app": {
+  "name": "YNAB",
+  "genre": "FINANCE",
+  "sells": {
+   "INR": "₹1,350 - ₹10,800",
+   "USD": "$14.99 - $109"
+  },
+  "shares": true
+ },
+ "com.zhiliaoapp.musically": {
+  "name": "TikTok",
+  "genre": "SOCIAL",
+  "sells": {
+   "USD": "$0.05 - $9,999.90"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "com.zing.zalo": {
+  "name": "Zalo",
+  "genre": "COMMUNICATION",
+  "sells": {
+   "INR": "₹20 - ₹29,200",
+   "USD": "$0.49 - $294.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "cz.ackee.ventusky": {
+  "name": "Ventusky",
+  "genre": "WEATHER",
+  "sells": {
+   "INR": "₹260 - ₹2,490",
+   "USD": "$3.99 - $24.99"
+  }
+ },
+ "cz.mobilesoft.appblock": {
+  "name": "AppBlock",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹25 - ₹11,700",
+   "USD": "$0.99 - $159.99"
+  },
+  "shares": true
+ },
+ "de.komoot.android": {
+  "name": "Komoot",
+  "genre": "HEALTH_AND_FITNESS",
+  "sells": {
+   "INR": "₹50 - ₹14,300",
+   "USD": "$0.99 - $124.99"
+  },
+  "shares": true
+ },
+ "de.stocard.stocard": {
+  "name": "Stocard"
+ },
+ "deezer.android.app": {
+  "name": "Deezer",
+  "genre": "MUSIC_AND_AUDIO",
+  "sells": {
+   "INR": "₹210 - ₹23,200",
+   "USD": "$4.99 - $203.88"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "dev.vodik7.atvtools": {
+  "name": "atvTools",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹190 - ₹1,850",
+   "USD": "$1.99 - $18.99"
+  },
+  "ads": true
+ },
+ "dk.tacit.android.foldersync.lite": {
+  "name": "FolderSync",
+  "genre": "COMMUNICATION",
+  "sells": {
+   "INR": "₹550 - ₹820",
+   "USD": "$4.99 - $7.49"
+  },
+  "ads": true
+ },
+ "droom.sleepIfUCan": {
+  "name": "Alarmy",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹79 - ₹14,100",
+   "USD": "$2.90 - $159.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "easy.sudoku.puzzle.solver.free": {
+  "name": "Sudoku",
+  "genre": "GAME_PUZZLE",
+  "sells": {
+   "INR": "₹24 - ₹1,650",
+   "USD": "$0.99 - $19.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "eu.darken.sdmse": {
+  "name": "SD Maid SE",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹95 - ₹190",
+   "USD": "$3.99 - $7.99"
+  }
+ },
+ "eu.duong.imagedatefixer": {
+  "name": "Image & Video Date Fixer",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹183.49 - ₹950",
+   "USD": "$4.49 - $22.89"
+  }
+ },
+ "eu.faircode.email": {
+  "name": "FairEmail, privacy aware email",
+  "genre": "COMMUNICATION",
+  "sells": {
+   "INR": "₹790",
+   "USD": "$7.49"
+  }
+ },
+ "eu.smartpatient.mytherapy": {
+  "name": "MyTherapy",
+  "genre": "MEDICAL",
+  "sells": {
+   "INR": "₹99 - ₹5,300",
+   "USD": "$0.99 - $49.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "exodusmovement.exodus": {
+  "name": "Exodus",
+  "genre": "FINANCE"
+ },
+ "flipboard.app": {
+  "name": "Flipboard",
+  "genre": "NEWS_AND_MAGAZINES",
+  "ads": true,
+  "shares": true
+ },
+ "fm.castbox.audiobook.radio.podcast": {
+  "name": "Castbox",
+  "genre": "MUSIC_AND_AUDIO",
+  "sells": {
+   "INR": "₹65 - ₹8,200",
+   "USD": "$0.99 - $99.99"
+  },
+  "ads": true
+ },
+ "free.vpn.unblock.proxy.turbovpn": {
+  "name": "Turbo VPN",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹65 - ₹6,100",
+   "USD": "$0.99 - $69.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "ginlemon.flowerfree": {
+  "name": "Smart Launcher",
+  "genre": "PERSONALIZATION",
+  "sells": {
+   "INR": "₹55 - ₹3,350",
+   "USD": "$0.49 - $29.99"
+  }
+ },
+ "idm.internet.download.manager": {
+  "name": "1DM",
+  "genre": "TOOLS",
+  "ads": true
+ },
+ "idm.internet.download.manager.plus": {
+  "name": "1DM+",
+  "genre": "TOOLS"
+ },
+ "in.amazon.mShop.android.shopping": {
+  "name": "Amazon India Shop, Pay, miniTV",
+  "genre": "SHOPPING",
+  "sells": {
+   "INR": "₹199 - ₹2,999"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "in.krosbits.castplugin": {
+  "name": "Cast Plug-in for Musicolet",
+  "genre": "MUSIC_AND_AUDIO"
+ },
+ "in.krosbits.musicolet": {
+  "name": "Musicolet",
+  "genre": "MUSIC_AND_AUDIO",
+  "sells": {
+   "INR": "₹99 - ₹1,192",
+   "USD": "$8.99 - $159.92"
+  }
+ },
+ "in.startv.hotstar": {
+  "name": "JioHotstar",
+  "genre": "ENTERTAINMENT",
+  "sells": {
+   "INR": "₹9 - ₹9,199",
+   "USD": "$13.99 - $94.99"
+  },
+  "ads": true
+ },
+ "io.appground.blek": {
+  "name": "Bluetooth Keyboard & Mouse",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹49 - ₹99",
+   "USD": "$4.49 - $4.99"
+  }
+ },
+ "io.github.jqssun.helium": {
+  "name": "Titanium Browser",
+  "genre": "COMMUNICATION"
+ },
+ "io.metamask": {
+  "name": "MetaMask",
+  "genre": "FINANCE",
+  "shares": true
+ },
+ "io.raindrop.raindropio": {
+  "name": "Raindrop",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹260 - ₹2,950",
+   "USD": "$2.99 - $27.99"
+  }
+ },
+ "io.yuka.android": {
+  "name": "Yuka",
+  "genre": "HEALTH_AND_FITNESS",
+  "sells": {
+   "INR": "₹950 - ₹1,900",
+   "USD": "$10 - $20"
+  }
+ },
+ "it.mirko.beta": {
+  "name": "Beta Maniac",
+  "genre": "LIFESTYLE",
+  "sells": {
+   "INR": "₹50 - ₹26,000",
+   "USD": "$0.99 - $384.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "jp.co.shueisha.mangaplus": {
+  "name": "MANGA Plus",
+  "genre": "COMICS",
+  "sells": {
+   "INR": "₹95 - ₹390",
+   "USD": "$1.99 - $4.99"
+  },
+  "ads": true
+ },
+ "jp.naver.line.android": {
+  "name": "LINE",
+  "genre": "COMMUNICATION",
+  "sells": {
+   "INR": "₹30 - ₹33,200",
+   "USD": "$0.29 - $394.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "jp.ne.ibis.ibispaintx.app": {
+  "name": "ibisPaint X",
+  "genre": "ART_AND_DESIGN",
+  "sells": {
+   "INR": "₹4 - ₹8,299.99",
+   "USD": "$2.99 - $79.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "jp.pxv.android": {
+  "name": "pixiv",
+  "genre": "ENTERTAINMENT",
+  "sells": {
+   "INR": "₹63.21 - ₹3,900",
+   "USD": "$0.99 - $44.90"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "me.clockify.android": {
+  "name": "Clockify",
+  "genre": "PRODUCTIVITY",
+  "shares": true
+ },
+ "me.proton.android.lumo": {
+  "name": "Lumo by Proton",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹909 - ₹16,788",
+   "USD": "$12.99 - $239.88"
+  }
+ },
+ "mega.privacy.android.app": {
+  "name": "MEGA",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹370 - ₹39,231.37",
+   "USD": "$3.49 - $366.62"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "net.daylio": {
+  "name": "Daylio",
+  "genre": "LIFESTYLE",
+  "sells": {
+   "INR": "₹40 - ₹3,850",
+   "USD": "$0.99 - $79.99"
+  },
+  "ads": true
+ },
+ "net.dinglisch.android.taskerm": {
+  "name": "Tasker",
+  "genre": "TOOLS",
+  "shares": true
+ },
+ "net.tsapps.appsales": {
+  "name": "AppSales",
+  "genre": "SHOPPING",
+  "sells": {
+   "INR": "₹1,300",
+   "USD": "$0.99 - $3.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "net.zedge.android": {
+  "name": "ZEDGE",
+  "genre": "PERSONALIZATION",
+  "sells": {
+   "INR": "₹29.99 - ₹30,000",
+   "USD": "$0.49 - $399.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "notion.id": {
+  "name": "Notion",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹1,200 - ₹26,900",
+   "USD": "$11.99 - $239.99"
+  },
+  "shares": true
+ },
+ "org.adblockplus.adblockplussbrowser": {
+  "name": "Adblock Plus",
+  "genre": "COMMUNICATION"
+ },
+ "org.hola.play": {
+  "name": "Hola VPN",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹1,100 - ₹7,800",
+   "USD": "$11.99 - $84.99"
+  },
+  "shares": true
+ },
+ "org.kustom.widget": {
+  "name": "KWGT Kustom Widget Maker",
+  "genre": "PERSONALIZATION",
+  "sells": {
+   "INR": "₹299",
+   "USD": "$6.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "org.readera": {
+  "name": "ReadEra",
+  "genre": "BOOKS_AND_REFERENCE"
+ },
+ "org.swiftapps.swiftbackup": {
+  "name": "Swift Backup",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹25 - ₹10,500",
+   "USD": "$0.99 - $29.99"
+  }
+ },
+ "org.telegram.messenger": {
+  "name": "Telegram",
+  "genre": "COMMUNICATION",
+  "sells": {
+   "INR": "₹29.99 - ₹28,700",
+   "USD": "$0.31 - $289.99"
+  }
+ },
+ "org.telegram.messenger.web": {
+  "name": "Telegram"
+ },
+ "org.telegram.plus": {
+  "name": "Plus Messenger",
+  "genre": "COMMUNICATION",
+  "sells": {
+   "INR": "₹620 - ₹10,400",
+   "USD": "$5.99 - $94.99"
+  },
+  "ads": true
+ },
+ "org.toshi": {
+  "name": "Base",
+  "genre": "FINANCE"
+ },
+ "org.totschnig.myexpenses": {
+  "name": "My Expenses",
+  "genre": "FINANCE",
+  "sells": {
+   "INR": "₹75 - ₹1,050",
+   "USD": "$1.29 - $22.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "org.withouthat.acalendar": {
+  "name": "aCalendar",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹180 - ₹890",
+   "USD": "$2.49 - $11.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "org.zwanoo.android.speedtest": {
+  "name": "Speedtest by Ookla",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹62.63 - ₹1,100",
+   "USD": "$0.99 - $9.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "pedometer.steptracker.calorieburner.stepcounter": {
+  "name": "Step Tracker",
+  "genre": "HEALTH_AND_FITNESS",
+  "sells": {
+   "INR": "₹180 - ₹12,300",
+   "USD": "$1.99 - $119.99"
+  },
+  "ads": true
+ },
+ "pl.solidexplorer2": {
+  "name": "Solid Explorer",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹10 - ₹1,900",
+   "USD": "$0.99 - $39.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "proton.android.pass": {
+  "name": "Password Manager",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹349 - ₹8,388",
+   "USD": "$4.99 - $119.88"
+  }
+ },
+ "ridmik.keyboard": {
+  "name": "Ridmik Keyboard",
+  "genre": "PRODUCTIVITY",
+  "sells": {
+   "INR": "₹95 - ₹290",
+   "USD": "$0.99 - $2.99"
+  },
+  "ads": true
+ },
+ "ru.zdevs.zarchiver": {
+  "name": "ZArchiver",
+  "genre": "TOOLS"
+ },
+ "ru.zdevs.zarchiver.pro": {
+  "name": "ZArchiver Pro",
+  "genre": "TOOLS"
+ },
+ "tech.simha.androidtvremote": {
+  "name": "Remote for Android TV",
+  "genre": "TOOLS",
+  "sells": {
+   "INR": "₹4 - ₹84,000",
+   "USD": "$3.99 - $19.99"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "tv.danmaku.bili": {
+  "name": "bilibili"
+ },
+ "tv.pluto.android": {
+  "name": "Pluto TV",
+  "genre": "ENTERTAINMENT",
+  "ads": true,
+  "shares": true
+ },
+ "tv.trakt.trakt": {
+  "name": "Trakt",
+  "genre": "ENTERTAINMENT",
+  "sells": {
+   "INR": "₹149",
+   "USD": "$5.99"
+  }
+ },
+ "tv.twitch.android.app": {
+  "name": "Twitch",
+  "genre": "ENTERTAINMENT",
+  "sells": {
+   "INR": "₹60 - ₹24,000",
+   "USD": "$0.99 - $1,598"
+  },
+  "ads": true,
+  "shares": true
+ },
+ "us.zoom.videomeetings": {
+  "name": "Zoom",
+  "genre": "BUSINESS",
+  "sells": {
+   "INR": "₹295 - ₹4,999",
+   "USD": "$10 - $169.99"
+  }
+ },
+ "video.downloader.videodownloader": {
+  "name": "Video Downloader",
+  "genre": "VIDEO_PLAYERS",
+  "sells": {
+   "INR": "₹260 - ₹620",
+   "USD": "$2.99 - $6.99"
+  },
+  "ads": true
+ },
+ "video.player.videoplayer": {
+  "name": "XPlayer",
+  "genre": "VIDEO_PLAYERS",
+  "sells": {
+   "INR": "₹100 - ₹4,450",
+   "USD": "$0.99 - $39.99"
+  },
+  "ads": true
+ },
+ "videoeditor.videorecorder.screenrecorder": {
+  "name": "XRecorder",
+  "genre": "VIDEO_PLAYERS",
+  "sells": {
+   "INR": "₹100 - ₹4,900",
+   "USD": "$0.99 - $49.99"
+  },
+  "ads": true
+ },
+ "wp.wattpad": {
+  "name": "Wattpad",
+  "genre": "BOOKS_AND_REFERENCE",
+  "sells": {
+   "INR": "₹21 - ₹5,400",
+   "USD": "$0.99 - $69.99"
+  },
+  "ads": true,
+  "shares": true
+ }
+}

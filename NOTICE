@@ -1,0 +1,40 @@
+Handset Data
+Copyright (C) 2026 sunraku-dev7
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version.
+
+See <https://www.gnu.org/licenses/gpl-3.0.txt>.
+
+---------------------------------------------------------------------------
+Third-party data and schema attribution
+---------------------------------------------------------------------------
+
+Catalog layout and provenance
+    shelf/ (Handset Store 2.0.4+):
+        Built independently by handset-store/catalog-pipeline from each app's own
+        upstream repository, F-Droid, IzzyOnDroid, AndroidFossApps (GPL-3.0),
+        and the community build sources listed below.
+        https://github.com/sunraku-dev7/handset-store
+
+    old/ (Handset Store 2.0.3 and earlier, retired):
+        The legacy catalog JSON schema (githubRepo, gitlabRepo, gitlabDomain,
+        codebergRepo, releaseKeyword) and baseline app entries are derived from
+        Orion-Data by RookieEnough, licensed under GPL-3.0.
+        https://github.com/RookieEnough/Orion-Data
+        https://github.com/RookieEnough/Orion-Store
+
+Upstream releases and community builds
+    Patch summaries and build indices:
+      - AndroidFossApps (f3ffo), licensed under GPL-3.0:
+        https://github.com/f3ffo/AndroidFossApps
+      - NullForge (nullcpy), licensed under GPL-3.0:
+        https://github.com/nullcpy/nullcpy.github.io
+      - Reseam (FiorenMas), licensed under GPL-3.0:
+        https://github.com/FiorenMas/Revanced-And-Revanced-Extended-Non-Root
+
+    Catalog entries index public metadata and release links from upstream
+    repositories, F-Droid, IzzyOnDroid, Morphe, NullForge, Reseam, and MicroG-RE
+    without modifying or rehosting third-party binaries.

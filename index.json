@@ -1,0 +1,26 @@
+{
+ "schema": 1,
+ "format": "HS1",
+ "generated_at": "2027-01-02T13:10:39+00:00",
+ "apps": 590,
+ "repos": 399,
+ "part_bytes": 1,
+ "parts": 256,
+ "categories": {
+  "privacy": 39,
+  "development": 18,
+  "browsers": 22,
+  "utility": 113,
+  "customization": 48,
+  "anime": 23,
+  "music": 46,
+  "reading": 31,
+  "media": 76,
+  "games": 18,
+  "productivity": 54,
+  "social": 56,
+  "education": 16,
+  "health": 27,
+  "manga": 3
+ }
+}
